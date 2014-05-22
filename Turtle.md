@@ -1,2 +1,2 @@
-[[Turtle for Activities]]
-[[Turtle for Contributors]]
+* [[Turtle for Activities]]
+* [[Turtle for Contributors]]
