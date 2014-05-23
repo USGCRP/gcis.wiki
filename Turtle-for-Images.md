@@ -1,4 +1,4 @@
-@prefix bibo: <http://purl.org/ontology/bibo/> .
+@prefix bibo: <http://purl.org/ontology/bibo/> . '\n'
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix dcmitype: <http://purl.org/dc/dcmitype/> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
