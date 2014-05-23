@@ -43,9 +43,15 @@
    prov:label "Global Temperature and Carbon Dioxide"^^xsd:string;
    dcterms:subject "temperature, carbon dioxide, global, observed"^^xsd:string.
 
-:826fc56f4-b4e0-425b-adc8-14c6d961d558> 
+:826fc56f4-b4e0-425b-adc8-14c6d961d558
         prov:wasDerivedFrom <http://data.globalchange.gov/dataset/nca3-ncdc-gst-anomalies-r201307> ;
         prov:wasDerivedFrom <http://data.globalchange.gov/dataset/nca3-epi-co2-r201307> .
+
+<http://data.globalchange.gov/report/nca3/chapter/our-changing-climate/figure/global-temperature-and-carbon-
+        dioxide> a prov:Entity, a gcis:Chapter, a bibo:Chapter, a gcis:Publication. 
+
+<http://data.globalchange.gov/report/nca3/chapter/our-changing-climate/figure/global-temperature-and-carbon
+        -dioxide> a prov:Entity, a gcis:figure.
 
 <http://data.gcis-dev-front.joss.ucar.edu/dataset/nca3-ncdc-gst-anomalies-r201307> a dcmitype:dataset; a   
         gcis:dataset .
