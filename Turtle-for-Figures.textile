@@ -1,0 +1,63 @@
+@prefix bibo: <http://purl.org/ontology/bibo/> .
+@prefix cito: <http://purl.org/spar/cito/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix gcis: <http://data.globalchange.gov/gcis.owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix : < http://data.globalchange.gov/report/nca3/chapter/our-changing-climate/figure/> .
+
+:observed-trends-in-hurricane-power-dissipation>
+   a prov:Entity; a gcis:Figure;
+   gcis:isFigureOf <http://data.globalchange.gov/report/nca3/chapter/our-changing-climate>;
+   gcis:hasImage <http://data.globalchange.gov/image/a79f2d3d-6dfa-43a1-aee4-4bdcd4bbe55f>;
+   dcterms:hasPart <http://data.globalchange.gov/image/a79f2d3d-6dfa-43a1-aee4-4bdcd4bbe55f>;
+   gcis:isFigureOf <http://data.globalchange.gov/report/nca3>;
+   dcterms:isPartOf <http://data.globalchange.gov/report/nca3>;
+   gcis:hasImage <http://data.globalchange.gov/image/f3e3f5be-07fe-4f94-ad77-67131ad5426b>;
+   dcterms:hasPart <http://data.globalchange.gov/image/f3e3f5be-07fe-4f94-ad77-67131ad5426b>;
+   gcis:isFigureOf <http://data.globalchange.gov/report/nca3>;
+   dcterms:isPartOf <http://data.globalchange.gov/report/nca3>;
+   gcis:figureNumber "2.23"^^xsd:float;
+   gcis:hasCaption "Recent variations of the Power Dissipation Index (PDI) in the North Atlantic and eastern North Pacific Oceans. PDI is an aggregate of storm intensity, frequency, and duration and provides a measure of total hurricane power over a hurricane season. There is a strong upward trend in Atlantic PDI, and a downward trend in the eastern North Pacific, both of which are well-supported by the reanalysis. Separate analyses (not shown) indicate a significant increase in the strength and in the number of the strongest hurricanes (Category 4 and 5) in the North Atlantic over this same time period. The PDI is calculated from historical data (IBTrACS&lt;tbib&gt;73711f67-22e4-469a-af2a-6a426e41f472&lt;/tbib&gt;) and from reanalyses using satellite data (UW/NCDC &amp;amp; ADT-HURSAT&lt;tbib&gt;6d2920f6-f06d-41fd-83e7-1fd61c40ae49&lt;/tbib&gt;&lt;sup&gt;,&lt;/sup&gt;&lt;tbib&gt;f748a8e5-7925-4fb4-a64c-57dd77279670&lt;/tbib&gt;). IBTrACS is the International Best Track Archive for Climate Stewardship, UW/NCDC is the University of Wisconsin/NOAA National Climatic Data Center satellite-derived hurricane intensity dataset, and ADT-HURSAT is the Advanced Dvorak Technique–Hurricane Satellite dataset (Figure source: adapted from Kossin et al. 2007&lt;tbib&gt;6d2920f6-f06d-41fd-83e7-1fd61c40ae49&lt;/tbib&gt;)."^^xsd:string;                  
+   dcterms:description "Recent variations of the Power Dissipation Index (PDI) in the North Atlantic and eastern North Pacific Oceans. PDI is an aggregate of storm intensity, frequency, and duration and provides a measure of total hurricane power over a hurricane season. There is a strong upward trend in Atlantic PDI, and a downward trend in the eastern North Pacific, both of which are well-supported by the reanalysis. Separate analyses (not shown) indicate a significant increase in the strength and in the number of the strongest hurricanes (Category 4 and 5) in the North Atlantic over this same time period. The PDI is calculated from historical data (IBTrACS&lt;tbib&gt;73711f67-22e4-469a-af2a-6a426e41f472&lt;/tbib&gt;) and from reanalyses using satellite data (UW/NCDC &amp;amp; ADT-HURSAT&lt;tbib&gt;6d2920f6-f06d-41fd-83e7-1fd61c40ae49&lt;/tbib&gt;&lt;sup&gt;,&lt;/sup&gt;&lt;tbib&gt;f748a8e5-7925-4fb4-a64c-57dd77279670&lt;/tbib&gt;). IBTrACS is the International Best Track Archive for Climate Stewardship, UW/NCDC is the University of Wisconsin/NOAA National Climatic Data Center satellite-derived hurricane intensity dataset, and ADT-HURSAT is the Advanced Dvorak Technique–Hurricane Satellite dataset (Figure source: adapted from Kossin et al. 2007&lt;tbib&gt;6d2920f6-f06d-41fd-83e7-1fd61c40ae49&lt;/tbib&gt;)."^^xsd:string;
+   dcterms:identifier "our-changing-climate";      
+   dcterms:created "2012-11-07T11:14:00"^^xsd:dateTime;      
+   dcterms:identifier "observed-trends-in-hurricane-power-dissipation";                           
+   gcis:northBoundLatitude ""^^xsd:float;
+   dwc:decimalLatitude "";
+   geo:lat "";
+   gcis:southBoundLatitude ""^^xsd:float;
+   dwc:decimalLatitude "";
+   geo:lat "";
+   gcis:westBoundLongitude ""^^xsd:float;
+   dwc:decimalLongitude "";
+   geo:long "";
+   gcis:eastBoundLongitude ""^^xsd:float;
+   dwc:decimalLongitude "";
+   geo:long "";
+   rdf:rest "23";
+   dcterms:identifier "<:%= $figure->report_identifier %>"; 
+   cito:cites "adapted from Kossin et al. 2007&lt;tbib&gt;6d2920f6-f06d-41fd-83e7-1fd61c40ae49&lt;/tbib&gt;";
+   dcterms:dateSubmitted ""^^xsd:dateTime;     
+   dcterms:date ""^^xsd:date;
+   gcis:startedAt ""^^xsd:dateTime;     
+   gcis:endedAt ""^^xsd:dateTime;            
+   dcterms:title "Observed Trends in Hurricane Power Dissipation"^^xsd:string;                
+   rdfs:label "Observed Trends in Hurricane Power Dissipation"^^xsd:string;
+   prov:label "Observed Trends in Hurricane Power Dissipation"^^xsd:string.
+
+<http://data.globalchange.gov/report/nca3/chapter/our-changing-climate/figure/observed-trends-in-hurricane-power-dissipation> 
+        prov:wasDerivedFrom <http://data.globalchange.gov/article/10.1029/2006GL028836> .
+
+<http://data.globalchange.gov/report/nca3/chapter/our-changing-climate> a prov:Entity; a gcis:Chapter; a bibo:Chapter; a gcis:Publication.
+
+<http://data.globalchange.gov/image/a79f2d3d-6dfa-43a1-aee4-4bdcd4bbe55f>a prov:Entity; a gcis:Image; a bibo:Image; a gcis:Publication; a dcmitype:Image.
+
+<http://data.globalchange.gov/report/nca3> a prov:Entity; a gcis:Report; a bibo:Report; a gcis:Publication.
+
+<http://data.globalchange.gov/article/10.1029/2006GL028836> a prov:Entity; a bibo:Article.
+
+
