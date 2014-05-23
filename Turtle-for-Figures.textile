@@ -9,7 +9,7 @@
 @prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
 @prefix : < http://data.globalchange.gov/report/nca3/chapter/our-changing-climate/figure/> .
 
-:observed-trends-in-hurricane-power-dissipation>
+:observed-trends-in-hurricane-power-dissipation
    a prov:Entity; a gcis:Figure;
    gcis:isFigureOf <http://data.globalchange.gov/report/nca3/chapter/our-changing-climate>;
    gcis:hasImage <http://data.globalchange.gov/image/a79f2d3d-6dfa-43a1-aee4-4bdcd4bbe55f>;
