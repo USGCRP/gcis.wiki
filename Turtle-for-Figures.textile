@@ -7,7 +7,7 @@
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
 @prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
-@prefix : < http://data.globalchange.gov/report/nca3/chapter/our-changing-climate/figure/> .
+@prefix : <http://data.globalchange.gov/report/nca3/figure> .
 
 :observed-trends-in-hurricane-power-dissipation
    a prov:Entity; a gcis:Figure;
