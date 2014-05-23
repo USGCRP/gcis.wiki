@@ -43,11 +43,9 @@
         prov:wasDerivedFrom <http://data.globalchange.gov/dataset/nca3-ncdc-gst-anomalies-r201307>;
         prov:wasDerivedFrom <http://data.globalchange.gov/dataset/nca3-epi-co2-r201307>.
 
-<http://data.globalchange.gov/report/nca3/chapter/our-changing-climate/figure/global-temperature-and-carbon-
-        dioxide> a prov:Entity, a gcis:Chapter, a bibo:Chapter, a gcis:Publication. 
+<http://data.globalchange.gov/report/nca3/chapter/our-changing-climate/figure/global-temperature-and-carbon-dioxide> a prov:Entity, a gcis:figure.
 
-<http://data.globalchange.gov/report/nca3/chapter/our-changing-climate/figure/global-temperature-and-carbon
-        -dioxide> a prov:Entity, a gcis:figure.
+<http://data.globalchange.gov/report/nca3/chapter/our-changing-climate/figure/global-temperature-and-carbon-dioxide> a prov:Entity, a gcis:figure.
 
 <http://data.globalchange.gov/dataset/nca3-ncdc-gst-anomalies-r201307> a dcmitype:dataset; a   
         gcis:dataset.
