@@ -18,10 +18,11 @@ This example describes the creation of the image <http://data.globalchange.gov/i
    dcterms:title "Global Temperature and Carbon Dioxide"^^xsd:string;      
 
 # This image is part of a figure
-   dcterms:isPartOf nca3:/chapter/our-changing-climate/figure/global-temperature-and-carbon-dioxide;
-   nca3:/chapter/our-changing-climate/figure/global-temperature-and-carbon-dioxide a prov:Entity, a gcis:figure.
+   dcterms:isPartOf nca3:/figure/global-temperature-and-carbon-dioxide;
+nca3:/figure/global-temperature-and-carbon-dioxide a prov:Entity, a gcis:figure.
 
 # It was created on July 31, 2013 at 14:30:05
+:26fc56f4-b4e0-425b-adc8-14c6d961d558
    dcterms:created "2013-07-31T14:30:05"^^xsd:dateTime;
 
 # Lat/longs
@@ -38,7 +39,6 @@ This example describes the creation of the image <http://data.globalchange.gov/i
 :826fc56f4-b4e0-425b-adc8-14c6d961d558
         prov:wasDerivedFrom :/dataset/nca3-ncdc-gst-anomalies-r201307;
         prov:wasDerivedFrom :/dataset/nca3-epi-co2-r201307.
-
 nca3:/dataset/nca3-ncdc-gst-anomalies-r201307 a gcis:dataset.
 nca3:/dataset/nca3-epi-co2-r201307 a gcis:dataset.
 ```
