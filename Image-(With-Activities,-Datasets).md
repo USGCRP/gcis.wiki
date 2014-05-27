@@ -5,13 +5,14 @@ This example describes the creation of the image <http://data.globalchange.gov/i
 @prefix bibo: <http://purl.org/ontology/bibo/> . 
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix dcmitype: <http://purl.org/dc/dcmitype/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
 @prefix gcis: <http://data.globalchange.gov/gcis.owl#> .
-@prefix org: <http://www.w3.org/ns/org#> .
 @prefix prov: <http://www.w3.org/ns/prov#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
 @prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix vivo: <http://vivoweb.org/ontology/core#> .
 @prefix : <http://data.globalchange.gov/> .
 
 :image/26fc56f4-b4e0-425b-adc8-14c6d961d558
