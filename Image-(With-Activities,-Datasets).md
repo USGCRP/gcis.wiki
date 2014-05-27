@@ -53,20 +53,43 @@ This example describes the creation of the image <http://data.globalchange.gov/i
    dcterms:title "NCDC Global Surface Temperature Anomalies";
    prov:label "NCDC Global Surface Temperature Anomalies";
    rdfs:label "NCDC Global Surface Temperature Anomalies";
-   dcterms:description "The global time series is produced from the Smith and Reynolds blended land and ocean data set (Smith et al., 2008). Global-average anomalies are calculated on an annual time scale. The global anomalies are provided with respect to the period 1901-2000, the 20th century average.\r\n\r\nLand surface temperatures are from the Global Historical Climate Network-Monthly (GHCN-M). Sea surface temperatures are determined using the extended reconstructed sea surface temperature (ERSST) analysis. ERSST uses the most recently available International Comprehensive Ocean-Atmosphere Data Set (ICOADS) and statistical methods that allow stable reconstruction using sparse data. Due to very sparse data, no global averages are computed before 1880. With more observations after 1880, the signal is stronger and more consistent over time.\r\n\r\nhttps://www.ncdc.noaa.gov/monitoring-references/faq/anomalies.php";
-180.00; minimum_longitude: -180.00;";
-   gcis:hasTemporalExtents "1880-01-01T00:00:00 2012-12-31T23:59:59" ;
+   dwc:year "2013"^^xsd:gYear;
    gcis:accessURL "https://www.ncdc.noaa.gov/ersst/merge.php"^^xsd:anyURI;
    gcis:hasURL "https://www.ncdc.noaa.gov/ersst/merge.php"^^xsd:anyURI.
+   dcterms:description "The global time series is produced from the Smith and Reynolds blended land and ocean data set (Smith et al., 2008). Global-average anomalies are calculated on an annual time scale. The global anomalies are provided with respect to the period 1901-2000, the 20th century average.\r\n\r\nLand surface temperatures are from the Global Historical Climate Network-Monthly (GHCN-M). Sea surface temperatures are determined using the extended reconstructed sea surface temperature (ERSST) analysis. ERSST uses the most recently available International Comprehensive Ocean-Atmosphere Data Set (ICOADS) and statistical methods that allow stable reconstruction using sparse data. Due to very sparse data, no global averages are computed before 1880. With more observations after 1880, the signal is stronger and more consistent over time.\r\n\r\nhttps://www.ncdc.noaa.gov/monitoring-references/faq/anomalies.php";
+180.00; minimum_longitude: -180.00;";
+    gcis:hasSpatialExtent "maximum_latitude: 90.00; minimum_latitude: -90.00; maximum_longitude: 180.00; minimum_longitude: -180.00;";
+   gcis:hasTemporalExtents "1880-01-01T00:00:00 2012-12-31T23:59:59" .
 
 
-:dataset/nca3-epi-co2-r201307 a prov:Entity, dcmitype:dataset, gcis:dataset;
+:dataset/nca3-epi-co2-r201307 
+   a dcmitype:dataset,prov:Entity, gcis:dataset;
+   dcterms:title "Earth Policy Institute Atmospheric Carbon Dioxide Concentration, 1000-2012";
+   prov:label "Earth Policy Institute Atmospheric Carbon Dioxide Concentration, 1000-2012";
+   rdfs:label "Earth Policy Institute Atmospheric Carbon Dioxide Concentration, 1000-2012";
+   gcis:accessURL "http://www.earth-policy.org/data_center/C23/"^^xsd:anyURI;
+   gcis:hasURL "http://www.earth-policy.org/data_center/C23/"^^xsd:anyURI.
+   dcterms:description "Atmospheric carbon dioxide concentration for the years 1000-2012.					\r\n\r\nSource: Compiled by Earth Policy Institute, with long term historical data from Worldwatch Institute, based on Thomas A. Boden et al., Trends &#39;93: A Compendium of Data on Global Change (Oak Ridge, TN: Oak Ridge National Laboratory, September 1994), and J.T. Houghton et al., eds., Climate Change 1995: The Science of Climate Change, Contribution of Working Group I to the Second Assessment Report of the Intergovernmental Panel on Climate Change (New York: Cambridge University Press, 1996); 1959 to 2012 from National Oceanic and Atmospheric Administration Earth System Research Laboratory, \&quot;Mauna Loa CO2 Annual Mean Data,\&quot; at www.esrl.noaa.gov/gmd/ccgg/trends/co2_data_mlo.html, updated 5 June 2013.";
+   dwc:year "2013"^^xsd:gYear;
+   gcis:hasSpatialExtent "maximum_latitude: 90.00; minimum_latitude: -90.00; maximum_longitude: 180.00; minimum_longitude: -180.00;";
+   gcis:hasTemporalExtents "1000-01-01T00:00:00 2012-12-31T23:59:59" .
    
-
 :activity/26fc56f4-nca3-epi-co2-r201307-process a gcis:Activity;
    prov:wasAttributedTo: Kenneth_Kunkel;
    prov:used :dataset/nca3-epi-co2-r201307
 
-:/activity/26fc56f4-nca3-ncdc-gst-anomalies-r201307-process a gcis:Activity.
+:/activity/26fc56f4-nca3-ncdc-gst-anomalies-r201307-process a gcis:Activity;
+   prov:wasAttributedTo: Kenneth_Kunkel;
+   prov:used :dataset/nca3-epi-co2-r201307
 
-```
+:person/1025
+   a prov:Person; a foaf:Person; a gcis:Agent;
+   dcterms:identifier "1025";
+   foaf:firstName "Kenneth";
+   foaf:givenName "Kenneth";
+   foaf:lastName "Kunkel";
+   foaf:familyName "Kunkel";
+   vivo:orcidId "0000-0001-6667-7047";
+   gcis:hasURL "http://cicsnc.org/people/kenneth-kunkel/",
+   
+
