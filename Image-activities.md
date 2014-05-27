@@ -1,0 +1,72 @@
+This example describes the creation of the image <http://data.globalchange.gov/image/26fc56f4-b4e0-425b-adc8-14c6d961d558>.
+![](http://data.globalchange.gov/assets/22/05/f91f3e0f9de762a469592dc44804/.thumb-fca6de6f-6e79-4937-9aff-984939354c79.png)
+
+```
+@prefix bibo: <http://purl.org/ontology/bibo/> . 
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix dcmitype: <http://purl.org/dc/dcmitype/> .
+@prefix gcis: <http://data.globalchange.gov/gcis.owl#> .
+@prefix org: <http://www.w3.org/ns/org#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix : <http://data.globalchange.gov/> .
+
+:image/26fc56f4-b4e0-425b-adc8-14c6d961d558
+   a prov:Entity, gcis:Image, bibo:Image, gcis:Publication, dcmitype:Image;
+   dcterms:identifier :26fc56f4-b4e0-425b-adc8-14c6d961d558;
+   dcterms:title "Global Temperature and Carbon Dioxide"^^xsd:string;      
+   rdf:label "Global Temperature and Carbon Dioxide"^^xsd:string;
+   prov:label "Global Temperature and Carbon Dioxide"^^xsd:string;
+   gcis:isImageOf <:report/nca3/chapter/our-changing-climate/figure/global-temperature-and-carbon-dioxide>;
+   dcterms:isPartOf <:/report/nca3/chapter/our-changing-climate/figure/global-temperature-and-carbon-dioxide>;
+   dcterms:created "2013-07-31T14:30:05"^^xsd:dateTime;
+   gcis:description "Carbon dioxide impacts temperatures"^^xsd:string;
+   gcis:northBoundLatitude "90.00"^^xsd:float;
+   dwc:decimalLatitude "90.00";
+   geo:lat "90.00";
+   gcis:southBoundLatitude "-90.00^^"xsd:float;
+   dwc:decimalLatitude "-90.00";
+   geo:lat "-90.00";
+   gcis:westBoundLongitude "180.00"^^xsd:float;
+   dwc:decimalLongitude "180.00";
+   geo:long "180.00";
+   gcis:eastBoundLongitude "-180.00"^^xsd:float;
+   dwc:decimalLongitude "-180.00";
+   geo:long "-180.00";
+   dcterms:dateSubmitted ""^^xsd:date;
+   gcis:startedAt "1880-01-01T00:00:00"^^xsd:dateTime;
+   gcis:endedAt "2012-12-31T23:59:59"^^xsd:dateTime;
+   dcterms:subject "temperature, carbon dioxide, global, observed"^^xsd:string.
+
+:image/26fc56f4-b4e0-425b-adc8-14c6d961d558
+        prov:wasDerivedFrom :dataset/nca3-ncdc-gst-anomalies-r201307;
+        prov:wasDerivedFrom :dataset/nca3-epi-co2-r201307.
+
+:report/nca3/chapter/our-changing-climate/figure/global-temperature-and-carbon-dioxide a prov:Entity, a
+        gcis:figure.                          
+
+:dataset/nca3-ncdc-gst-anomalies-r201307 
+   a dcmitype:dataset,prov:Entity, gcis:dataset;
+   dcterms:title "NCDC Global Surface Temperature Anomalies";
+   prov:label "NCDC Global Surface Temperature Anomalies";
+   rdfs:label "NCDC Global Surface Temperature Anomalies";
+   dcterms:description "The global time series is produced from the Smith and Reynolds blended land and ocean data set (Smith et al., 2008). Global-average anomalies are calculated on an annual time scale. The global anomalies are provided with respect to the period 1901-2000, the 20th century average.\r\n\r\nLand surface temperatures are from the Global Historical Climate Network-Monthly (GHCN-M). Sea surface temperatures are determined using the extended reconstructed sea surface temperature (ERSST) analysis. ERSST uses the most recently available International Comprehensive Ocean-Atmosphere Data Set (ICOADS) and statistical methods that allow stable reconstruction using sparse data. Due to very sparse data, no global averages are computed before 1880. With more observations after 1880, the signal is stronger and more consistent over time.\r\n\r\nhttps://www.ncdc.noaa.gov/monitoring-references/faq/anomalies.php";
+180.00; minimum_longitude: -180.00;";
+   gcis:hasTemporalExtents "1880-01-01T00:00:00 2012-12-31T23:59:59" ;
+   gcis:accessURL "https://www.ncdc.noaa.gov/ersst/merge.php"^^xsd:anyURI;
+   gcis:hasURL "https://www.ncdc.noaa.gov/ersst/merge.php"^^xsd:anyURI.
+
+
+:dataset/nca3-epi-co2-r201307 a prov:Entity, dcmitype:dataset, gcis:dataset;
+   
+
+:activity/26fc56f4-nca3-epi-co2-r201307-process a gcis:Activity;
+   prov:wasAttributedTo: Kenneth_Kunkel;
+   prov:used :dataset/nca3-epi-co2-r201307
+
+:/activity/26fc56f4-nca3-ncdc-gst-anomalies-r201307-process a gcis:Activity.
+
+```
