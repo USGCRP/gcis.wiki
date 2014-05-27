@@ -24,25 +24,25 @@
     @prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
     @prefix fabio: <http://purl.org/spar/fabio/> .
     @prefix schema: <http://schema.org/> .
-    @prefix : <http://data.globalchange.gov/activity/> .
+    @prefix : <http://data.globalchange.gov/> .
 
-    :testactivity
-       a prov:Activity, :testactivity;
-       dcterms:identifier :006264b2-nca3-cmip3-r201205-process;
+    :/activity/testactivity
+       a prov:Activity, :/activity/testactivity;
+       dcterms:identifier :/activity/006264b2-nca3-cmip3-r201205-process;
        prov:startedAtTime "2012-04-15T13:00:00-04:00"^^xsd:dateTime;
        ext:StartTime "2012-04-15T13:00:00-04:00"^^xsd:dateTime;
        prov:endedAtTime "2012-04-15T14:30:00-04:00"^^xsd:dateTime;
        ext:EndTime "2012-04-15T14:30:00-04:00"^^xsd:dateTime;
        dcterms:SizeOrDuration "100 hours"^^xsd:string;
-       fabio:DataFile :pr_sresa2;
-       prov:generated :pr_sresa2;
-       dcmitype:software :linux;
-       gcis:Software :linux;
+       fabio:DataFile "pr_sresa2";
+       prov:generated "pr_sresa2";
+       dcmitype:software "linux";
+       gcis:Software "linux";
        meth:Methodology "1. For each model at each grid point, the mean winter precipitation under the higher emissions scenario"^^xsd:string;
     .
 
-    :pr_sresa2 a prov:Entity;
+    pr_sresa2 a prov:Entity;
       foaf:name "pr_sresa2_2071-2099_percent_change.nc".
 
-    :linux a prov:Entity;
+    linux a prov:Entity;
        foaf:name "Red Hat Enterprise Linux Server release 6.4".
