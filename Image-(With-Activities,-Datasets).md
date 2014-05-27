@@ -41,13 +41,13 @@ This example describes the creation of the image <http://data.globalchange.gov/i
    gcis:endedAt "2012-12-31T23:59:59"^^xsd:dateTime;
    dcterms:subject "temperature, carbon dioxide, global, observed"^^xsd:string.
 
+:report/nca3/chapter/our-changing-climate/figure/global-temperature-and-carbon-dioxide a prov:Entity, a
+        gcis:figure. 
+
 :image/26fc56f4-b4e0-425b-adc8-14c6d961d558
         prov:wasDerivedFrom :dataset/nca3-ncdc-gst-anomalies-r201307;
-        prov:wasDerivedFrom :dataset/nca3-epi-co2-r201307.
-
-:report/nca3/chapter/our-changing-climate/figure/global-temperature-and-carbon-dioxide a prov:Entity, a
-        gcis:figure.                          
-
+        prov:wasDerivedFrom :dataset/nca3-epi-co2-r201307.   
+                      
 :dataset/nca3-ncdc-gst-anomalies-r201307 
    a dcmitype:dataset,prov:Entity, gcis:dataset;
    dcterms:title "NCDC Global Surface Temperature Anomalies";
