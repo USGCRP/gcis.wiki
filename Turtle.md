@@ -5,3 +5,5 @@ Turtle examples
 * [[Turtle for Images]]
 * [[Turtle for Figures]]
 * [[Turtle for Tables]]
+* [[Turtle for Datasets]]
+* [[Turtle for Chapters]]
