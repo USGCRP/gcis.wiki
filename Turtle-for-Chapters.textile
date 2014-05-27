@@ -28,13 +28,13 @@
    gcis:hasFinding :report/nca3/chapter/our-changing-climate/finding/us-temperature-increased;
    gcis:hasFinding :report/nca3/chapter/our-changing-climate/finding/frost-free-season-length-increasing.
 
-:report/nca3/chapter/our-changing-climate/figure/ten-indicators-of-a-warming-world
+:report/nca3/chapter/our-changing-climate/figure/ten-indicators-of-a-warming-world;
    a prov:Entity, gcis:Figure.
-:report/nca3/chapter/our-changing-climate/figure/ten-indicators-of-a-warming-world
+:report/nca3/chapter/our-changing-climate/figure/ten-indicators-of-a-warming-world;
    a prov:Entity, gcis:Figure.
-:report/nca3/chapter/our-changing-climate/figure/global-temperature-and-carbon-dioxide
+:report/nca3/chapter/our-changing-climate/figure/global-temperature-and-carbon-dioxide;
    a prov:Entity, gcis:Figure.
-:report/nca3/chapter/our-changing-climate/figure/global-temperature-and-carbon-dioxide
+:report/nca3/chapter/our-changing-climate/figure/global-temperature-and-carbon-dioxide;
    a prov:Entity, gcis:Figure.
 :report/nca3/chapter/our-changing-climate/figure/separating-human-and-natural-influences-on-climate;
    a prov:Entity, gcis:Figure.
