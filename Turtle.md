@@ -2,7 +2,7 @@ Turtle examples
 ===
 * [[Turtle for Activities]]
 * [[Turtle for Contributors]]
-* [[Turtle for Images]]
+* [[Creating an Image]]
 * [[Turtle for Figures]]
 * [[Turtle for Tables]]
 * [[Turtle for Datasets]]
