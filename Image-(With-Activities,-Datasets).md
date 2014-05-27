@@ -69,7 +69,7 @@ This example describes the creation of the image <http://data.globalchange.gov/i
    prov:label "Earth Policy Institute Atmospheric Carbon Dioxide Concentration, 1000-2012";
    rdfs:label "Earth Policy Institute Atmospheric Carbon Dioxide Concentration, 1000-2012";
    gcis:accessURL "http://www.earth-policy.org/data_center/C23/"^^xsd:anyURI;
-   gcis:hasURL "http://www.earth-policy.org/data_center/C23/"^^xsd:anyURI.
+   gcis:hasURL "http://www.earth-policy.org/data_center/C23/"^^xsd:anyURI;
    dcterms:description "Atmospheric carbon dioxide concentration for the years 1000-2012.					\r\n\r\nSource: Compiled by Earth Policy Institute, with long term historical data from Worldwatch Institute, based on Thomas A. Boden et al., Trends &#39;93: A Compendium of Data on Global Change (Oak Ridge, TN: Oak Ridge National Laboratory, September 1994), and J.T. Houghton et al., eds., Climate Change 1995: The Science of Climate Change, Contribution of Working Group I to the Second Assessment Report of the Intergovernmental Panel on Climate Change (New York: Cambridge University Press, 1996); 1959 to 2012 from National Oceanic and Atmospheric Administration Earth System Research Laboratory, \&quot;Mauna Loa CO2 Annual Mean Data,\&quot; at www.esrl.noaa.gov/gmd/ccgg/trends/co2_data_mlo.html, updated 5 June 2013.";
    dwc:year "2013"^^xsd:gYear;
    gcis:hasSpatialExtent "maximum_latitude: 90.00; minimum_latitude: -90.00; maximum_longitude: 180.00; minimum_longitude: -180.00;";
@@ -77,11 +77,11 @@ This example describes the creation of the image <http://data.globalchange.gov/i
    
 :activity/26fc56f4-nca3-epi-co2-r201307-process a gcis:Activity;
    prov:wasAttributedTo: Kenneth_Kunkel;
-   prov:used :dataset/nca3-epi-co2-r201307
+   prov:used :dataset/nca3-epi-co2-r201307.
 
 :/activity/26fc56f4-nca3-ncdc-gst-anomalies-r201307-process a gcis:Activity;
    prov:wasAttributedTo: Kenneth_Kunkel;
-   prov:used :dataset/nca3-epi-co2-r201307
+   prov:used :dataset/nca3-epi-co2-r201307.
 
 :person/1025
    a prov:Person; a foaf:Person; a gcis:Agent;
