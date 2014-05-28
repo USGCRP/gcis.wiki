@@ -110,16 +110,16 @@ This example describes the creation of the image <http://data.globalchange.gov/i
    gcis:hasSpatialExtent "maximum_latitude: 90.00; minimum_latitude: -90.00; maximum_longitude: 180.00; minimum_longitude: -180.00;";
    gcis:hasTemporalExtents "1000-01-01T00:00:00 2012-12-31T23:59:59" .
    
-:activity/26fc56f4-nca3-epi-co2-r201307-process a gcis:Activity;  ## Activity 1
-    dcterms:identifier "26fc56f4-nca3-ncdc-gst-anomalies-r201307-process"
-    prov:startedAtTime "n/a";
-    prov:endedAtTime "n/a";   
-    dcterms:SizeOrDuration "6 hours"^^xsd:string;   
-    fabio:DataFile "Atmos_CO2_conc_1000-2012.xlsx\r\n1880-2012.csv\r\nCS_global temp and co2_1880-2012_original.xlsx\r\nCS_global temp and co2 1880-2012 V3.png";
-    gcis:Software "Mac OSX (darwin x86_64 m64)";
-    meth:Methodology "No additional methods were applied." ;
-    prov:wasAttributedTo: :person/1025;
-    prov:used :dataset/nca3-epi-co2-r201307
+:activity/26fc56f4-nca3-ncdc-gst-anomalies-r201307-process a gcis:Activity;  ## Activity 1
+   dcterms:identifier "26fc56f4-nca3-ncdc-gst-anomalies-r201307-process";
+   prov:startedAtTime "not_available";
+   prov:endedAtTime "not_available";     
+   dcterms:SizeOrDuration "6 hours"^^xsd:string;   
+   fabio:DataFile "Atmos_CO2_conc_1000-2012.xlsx\r\n1880-2012.csv\r\nCS_global temp and co2_1880-2012_original.xlsx\r\nCS_global temp and co2 1880-2012 V3.png";
+   gcis:Software "Mac OSX (darwin x86_64 m64)";
+   meth:Methodology "No additional methods were applied." .
+   prov:wasAttributedTo: :person/1025;
+   prov:used :dataset/nca3-epi-co2-r201307
         prov:qualifiedAttribution [
              a prov:attribution;
              prov:agent :person/1025;
@@ -127,8 +127,15 @@ This example describes the creation of the image <http://data.globalchange.gov/i
         ] .
    
 :/activity/26fc56f4-nca3-ncdc-gst-anomalies-r201307-process a gcis:Activity;    ## Activity 2
-    prov:wasAttributedTo: ":person/1025";
-    prov:used :dataset/nca3-epi-co2-r201307
+   dcterms:identifier "26fc56f4-nca3-epi-co2-r201307-process";
+   prov:startedAtTime "not_available";
+   prov:endedAtTime "not_available";   
+   dcterms:SizeOrDuration "6 hours"^^xsd:string;   
+   fabio:DataFile "Atmos_CO2_conc_1000-2012.xlsx\r\n1880-2012.csv\r\nCS_global temp and co2_1880-2012_original.xlsx\r\nCS_global temp and co2 1880-2012 V3.png";
+   gcis:Software "MAC OS X (darwin x86_64 m64)";
+   meth:Methodology "No additional methods were applied." .
+   prov:wasAttributedTo: ":person/1025";
+   prov:used :dataset/nca3-epi-co2-r201307
         prov:qualifiedAttribution [
              a prov:attribution;
              prov:agent :person/1025;
@@ -182,6 +189,7 @@ a prov:Person; a foaf:Person; a gcis:Agent;  ## person/1008
    skos:prefLabel "University of Illinois";
    gcis:hasURL "http://illinois.edu"^^xsd:anyURI;
    dwc:countryCode "US".
+
 
 "US"  ## the US 
    a prov:Entity;
