@@ -145,10 +145,25 @@ a prov:Person; a foaf:Person; a gcis:Agent;  ## person/1009
    foaf:lastName "Walsh";
    vivo:orcidId "0000-0003-2424-5208";
    gcis:hasURL "http://www.iarc.uaf.edu/people/jwalsh"^^xsd:anyURI;
-   foaf:page "http://cicsnc.org/people/kenneth-kunkel/"^^xsd:anyURI;
-   gcis:worksAt <:organization/cooperative-institute-climate-satellites-nc>. 
+   gcis:worksAt :organization/university-illinois. 
 
-<:organization/cooperative-institute-climate-satellites-nc>  ## person/1009 (John Walsh's) orgs
+:organization/cooperative-institute-climate-satellites-nc  ## person/1009 (John Walsh's) orgs
+   a gcis:Organization, org:Organization, prov:Organization, foaf:Organization, gcis:Agent;
+   dcterms:identifier "university-illinois";
+   skos:prefLabel "University of Illinois";
+   gcis:hasURL "http://illinois.edu"^^xsd:anyURI;
+   dwc:countryCode "US".
+
+:person/1008
+a prov:Person; a foaf:Person; a gcis:Agent;  ## person/1008 
+   dcterms:identifier "1008";
+   foaf:firstName "Donald";
+   foaf:lastName "Wuebbles";
+   vivo:orcidId "N/A";
+   gcis:hasURL "http://www.atmos.illinois.edu/people/wuebbles.htm"^^xsd:anyURI;
+   gcis:worksAt :organization/university-illinois. 
+
+:organization/cooperative-institute-climate-satellites-nc  ## same org for /person/1009 and /person/1008
    a gcis:Organization, org:Organization, prov:Organization, foaf:Organization, gcis:Agent;
    dcterms:identifier "university-illinois";
    skos:prefLabel "University of Illinois";
