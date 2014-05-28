@@ -166,7 +166,7 @@ On July 31, 2013 Kenneth Kunkel, a scientist at CICS-NC, created the image <http
    gcis:hasURL "http://www.iarc.uaf.edu/people/jwalsh"^^xsd:anyURI;
    gcis:worksAt :organization/university-illinois. 
 
-:organization/cooperative-institute-climate-satellites-nc  ## person/1009 (John Walsh's) orgs
+:organization/university-illinois  ## person/1009 (John Walsh's) orgs
    a gcis:Organization, org:Organization, prov:Organization, foaf:Organization, gcis:Agent;
    dcterms:identifier "university-illinois";
    skos:prefLabel "University of Illinois";
