@@ -2,65 +2,58 @@ This example describes the creation of the image <http://data.globalchange.gov/i
 ![](http://data.globalchange.gov/assets/22/05/f91f3e0f9de762a469592dc44804/.thumb-fca6de6f-6e79-4937-9aff-984939354c79.png)
 
 ```
-@prefix bibo: <http://purl.org/ontology/bibo/> . 
+@prefix bibo: <http://purl.org/ontology/bibo/> .
+@prefix cito: <http://purl.org/spar/cito/> . 
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix dcmitype: <http://purl.org/dc/dcmitype/> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
 @prefix gcis: <http://data.globalchange.gov/gcis.owl#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
 @prefix prov: <http://www.w3.org/ns/prov#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
-@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
-@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
 @prefix vivo: <http://vivoweb.org/ontology/core#> .
 @prefix : <http://data.globalchange.gov/> .
 
 :image/26fc56f4-b4e0-425b-adc8-14c6d961d558
    a prov:Entity, gcis:Image, bibo:Image, gcis:Publication, dcmitype:Image;
-   dcterms:identifier :26fc56f4-b4e0-425b-adc8-14c6d961d558;
+   dcterms:identifier "26fc56f4-b4e0-425b-adc8-14c6d961d55";
    dcterms:title "Global Temperature and Carbon Dioxide"^^xsd:string;      
-   gcis:isImageOf <:report/nca3/chapter/our-changing-climate/figure/global-temperature-and-carbon-dioxide>;
-   gcis:isImageOf <:report/nca3/chapter/our-changing-climate/>;
-   gcis:isImageOf <:report/nca3/>;
+   gcis:isImageOf :report/nca3/chapter/our-changing-climate/figure/global-temperature-and-carbon-dioxide;
+   gcis:isImageOf :report/nca3/chapter/our-changing-climate/;
+   gcis:isImageOf :report/nca3/;
    dcterms:created "2013-07-31T14:30:05"^^xsd:dateTime;
    gcis:description "Carbon dioxide impacts temperatures"^^xsd:string;
    prov:wasDerivedFrom :dataset/nca3-ncdc-gst-anomalies-r201307;
    prov:wasDerivedFrom :dataset/nca3-epi-co2-r201307; 
    gcis:northBoundLatitude "90.00"^^xsd:float;
-   dwc:decimalLatitude "90.00";
-   geo:lat "90.00";
    gcis:southBoundLatitude "-90.00^^"xsd:float;
-   dwc:decimalLatitude "-90.00";
-   geo:lat "-90.00";
    gcis:westBoundLongitude "180.00"^^xsd:float;
-   dwc:decimalLongitude "180.00";
-   geo:long "180.00";
    gcis:eastBoundLongitude "-180.00"^^xsd:float;
-   dwc:decimalLongitude "-180.00";
-   geo:long "-180.00";
-   dcterms:dateSubmitted ""^^xsd:date;
+   dcterms:dateSubmitted "n/a"^^xsd:date;
    gcis:startedAt "1880-01-01T00:00:00"^^xsd:dateTime;
    gcis:endedAt "2012-12-31T23:59:59"^^xsd:dateTime;
    dcterms:subject "temperature, carbon dioxide, global, observed"^^xsd:string.
 
 :report/nca3/chapter/our-changing-climate/figure/global-temperature-and-carbon-dioxide ##figure
         a prov:Entity, a gcis:figure;
-        dcterms:identifier ":global-temperature-and-carbon-dioxide";
+        dcterms:identifier "global-temperature-and-carbon-dioxide";
         dcterms:title "Global Temperature and Carbon Dioxide"^^xsd:string;
         gcis:isFigureOf :report/nca3/chapter/our-changing-climate;
-        dcterms:hasPart :image/26fc56f4-b4e0-425b-adc8-14c6d961d558;
         gcis:isFigureOf :report/nca3;
+        dcterms:hasPart :image/26fc56f4-b4e0-425b-adc8-14c6d961d558;
         rdf:value "2.2"^^xsd:float;
    gcis:hasCaption "Global annual average temperature (as measured over both land and oceans) has increased by more than 1.5°F (0.8°C) since 1880 (through 2012). Red bars show temperatures above the long-term average, and blue bars indicate temperatures below the long-term average. The black line shows atmospheric carbon dioxide (CO&lt;sub&gt;2&lt;/sub&gt;) concentration in parts per million (ppm). While there is a clear long-term global warming trend, some years do not show a temperature increase relative to the previous year, and some years show greater changes than others. These year-to-year fluctuations in temperature are due to natural processes, such as the effects of El Niños, La Niñas, and volcanic eruptions. (Figure source: updated from Karl et al. 2009&lt;tbib&gt;e251f590-177e-4ba6-8ed1-6f68b5e54c8a&lt;/tbib&gt;)."^^xsd:string;                  
-   dcterms:description "Global annual average temperature (as measured over both land and oceans) has increased by more than 1.5°F (0.8°C) since 1880 (through 2012). Red bars show temperatures above the long-term average, and blue bars indicate temperatures below the long-term average. The black line shows atmospheric carbon dioxide (CO&lt;sub&gt;2&lt;/sub&gt;) concentration in parts per million (ppm). While there is a clear long-term global warming trend, some years do not show a temperature increase relative to the previous year, and some years show greater changes than others. These year-to-year fluctuations in temperature are due to natural processes, such as the effects of El Niños, La Niñas, and volcanic eruptions. (Figure source: updated from Karl et al. 2009&lt;tbib&gt;e251f590-177e-4ba6-8ed1-6f68b5e54c8a&lt;/tbib&gt;)."^^xsd:string;
    dcterms:created "2013-11-06T09:53:23"^^xsd:dateTime;                                    
    cito:cites "updated from Karl et al. 2009&lt;tbib&gt;e251f590-177e-4ba6-8ed1-6f68b5e54c8a&lt;/tbib&gt;".           
     
 :report/nca3/chapter/our-changing-climate/  ## chapter
     dcterms:identifier "our-changing-climate";
     gcis:chapterNumber "2";
-    dcterms:title "Our Changing Climate";
-    gcis:chapterOf ":report/nca3/";
+    dcterms:title "Our Changing Climate"^^xsd:string;
+    gcis:chapterOf :report/nca3/;
     gcis:hasURL "http://nca2014.globalchange.gov/report/our-changing-climate/introduction";
     prov:wasAttributedTo :person/1009;
                          :person/1008; 
@@ -86,7 +79,7 @@ This example describes the creation of the image <http://data.globalchange.gov/i
     dcterms:type "assessment";
     gcis:hasChapter :report/nca3/chapter/our-changing-climate/ .
 
-:finding/global-climate-is-changing  ## finding
+:finding/global-climate-is-changing  ## the finding related to the chapter listed above
     a prov:Entity, gcis:Finding; 
    dcterms:identifier "global-climate-is-changing"; 
    rdfs:label "Global climate is changing and this change is apparent across a wide range of observations.          The global warming of the past 50 years is primarily due to human activities."^^xsd:string;   
@@ -100,10 +93,7 @@ This example describes the creation of the image <http://data.globalchange.gov/i
 :dataset/nca3-ncdc-gst-anomalies-r201307      ##dataset 1
    a dcmitype:dataset, prov:Entity, gcis:dataset;
    dcterms:title "NCDC Global Surface Temperature Anomalies";
-   prov:label "NCDC Global Surface Temperature Anomalies";
-   rdfs:label "NCDC Global Surface Temperature Anomalies";
    dwc:year "2013"^^xsd:gYear;
-   gcis:accessURL "https://www.ncdc.noaa.gov/ersst/merge.php"^^xsd:anyURI;
    gcis:hasURL "https://www.ncdc.noaa.gov/ersst/merge.php"^^xsd:anyURI.
    dcterms:description "The global time series is produced from the Smith and Reynolds blended land and ocean data set (Smith et al., 2008). Global-average anomalies are calculated on an annual time scale. The global anomalies are provided with respect to the period 1901-2000, the 20th century average.\r\n\r\nLand surface temperatures are from the Global Historical Climate Network-Monthly (GHCN-M). Sea surface temperatures are determined using the extended reconstructed sea surface temperature (ERSST) analysis. ERSST uses the most recently available International Comprehensive Ocean-Atmosphere Data Set (ICOADS) and statistical methods that allow stable reconstruction using sparse data. Due to very sparse data, no global averages are computed before 1880. With more observations after 1880, the signal is stronger and more consistent over time.\r\n\r\nhttps://www.ncdc.noaa.gov/monitoring-references/faq/anomalies.php";
 180.00; minimum_longitude: -180.00;";
@@ -114,9 +104,6 @@ This example describes the creation of the image <http://data.globalchange.gov/i
 :dataset/nca3-epi-co2-r201307  ## dataset 2
    a dcmitype:dataset,prov:Entity, gcis:dataset;
    dcterms:title "Earth Policy Institute Atmospheric Carbon Dioxide Concentration, 1000-2012";
-   prov:label "Earth Policy Institute Atmospheric Carbon Dioxide Concentration, 1000-2012";
-   rdfs:label "Earth Policy Institute Atmospheric Carbon Dioxide Concentration, 1000-2012";
-   gcis:accessURL "http://www.earth-policy.org/data_center/C23/"^^xsd:anyURI;
    gcis:hasURL "http://www.earth-policy.org/data_center/C23/"^^xsd:anyURI;
    dcterms:description "Atmospheric carbon dioxide concentration for the years 1000-2012.					\r\n\r\nSource: Compiled by Earth Policy Institute, with long term historical data from Worldwatch Institute, based on Thomas A. Boden et al., Trends &#39;93: A Compendium of Data on Global Change (Oak Ridge, TN: Oak Ridge National Laboratory, September 1994), and J.T. Houghton et al., eds., Climate Change 1995: The Science of Climate Change, Contribution of Working Group I to the Second Assessment Report of the Intergovernmental Panel on Climate Change (New York: Cambridge University Press, 1996); 1959 to 2012 from National Oceanic and Atmospheric Administration Earth System Research Laboratory, \&quot;Mauna Loa CO2 Annual Mean Data,\&quot; at www.esrl.noaa.gov/gmd/ccgg/trends/co2_data_mlo.html, updated 5 June 2013.";
    dwc:year "2013"^^xsd:gYear;
@@ -137,8 +124,9 @@ This example describes the creation of the image <http://data.globalchange.gov/i
     prov:used :dataset/nca3-epi-co2-r201307
         prov:qualifiedAttribution [
              a prov:attribution;
-             prov:agent ":person/1025";
+             prov:agent :person/1025;
              prov:hadRole "scientist";
+         ] .
 
 :person/1025   ## person behind the activity.  Note: K. Kunkel has URI /person/1025, not /person/kunkel
    a prov:Person; a foaf:Person; a gcis:Agent;
@@ -147,8 +135,7 @@ This example describes the creation of the image <http://data.globalchange.gov/i
    foaf:lastName "Kunkel";
    vivo:orcidId "0000-0001-6667-7047";
    gcis:hasURL "http://cicsnc.org/people/kenneth-kunkel/"^^xsd:anyURI;
-   foaf:page "http://cicsnc.org/people/kenneth-kunkel/"^^xsd:anyURI;
-   gcis:worksAt <:organization/cooperative-institute-climate-satellites-nc>. 
+   gcis:worksAt :organization/cooperative-institute-climate-satellites-nc. 
 
 :organization/cooperative-institute-climate-satellites-nc  ## K. Kunkel's orgs
    a gcis:Organization, org:Organization, prov:Organization, foaf:Organization, gcis:Agent;
