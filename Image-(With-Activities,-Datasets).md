@@ -55,11 +55,11 @@ This example describes the creation of the image <http://data.globalchange.gov/i
    dcterms:created "2013-11-06T09:53:23"^^xsd:dateTime;                                    
    cito:cites "updated from Karl et al. 2009&lt;tbib&gt;e251f590-177e-4ba6-8ed1-6f68b5e54c8a&lt;/tbib&gt;".           
     
-:image/26fc56f4-b4e0-425b-adc8-14c6d961d558
+:image/26fc56f4-b4e0-425b-adc8-14c6d961d558  ##datasets
         prov:wasDerivedFrom :dataset/nca3-ncdc-gst-anomalies-r201307;
         prov:wasDerivedFrom :dataset/nca3-epi-co2-r201307.   
                       
-:dataset/nca3-ncdc-gst-anomalies-r201307 
+:dataset/nca3-ncdc-gst-anomalies-r201307      ##dataset 1
    a dcmitype:dataset,prov:Entity, gcis:dataset;
    dcterms:title "NCDC Global Surface Temperature Anomalies";
    prov:label "NCDC Global Surface Temperature Anomalies";
@@ -73,7 +73,7 @@ This example describes the creation of the image <http://data.globalchange.gov/i
    gcis:hasTemporalExtents "1880-01-01T00:00:00 2012-12-31T23:59:59" .
 
 
-:dataset/nca3-epi-co2-r201307 
+:dataset/nca3-epi-co2-r201307  ## dataset 2
    a dcmitype:dataset,prov:Entity, gcis:dataset;
    dcterms:title "Earth Policy Institute Atmospheric Carbon Dioxide Concentration, 1000-2012";
    prov:label "Earth Policy Institute Atmospheric Carbon Dioxide Concentration, 1000-2012";
@@ -86,20 +86,28 @@ This example describes the creation of the image <http://data.globalchange.gov/i
    gcis:hasTemporalExtents "1000-01-01T00:00:00 2012-12-31T23:59:59" .
    
 :activity/26fc56f4-nca3-epi-co2-r201307-process a gcis:Activity;
-   prov:wasAttributedTo: Kenneth_Kunkel;
-   prov:used :dataset/nca3-epi-co2-r201307.
+    prov:wasAttributedTo: "Kenneth_Kunkel";
+    prov:used :dataset/nca3-epi-co2-r201307
+        prov:qualifiedAttribution [
+             a prov:attribution;
+             prov:agent Kenneth_Kunkel;
+             prov:hadRole "scientist";
+        ] .
+   
 
 :/activity/26fc56f4-nca3-ncdc-gst-anomalies-r201307-process a gcis:Activity;
-   prov:wasAttributedTo: Kenneth_Kunkel;
-   prov:used :dataset/nca3-epi-co2-r201307.
+    prov:wasAttributedTo: Kenneth_Kunkel;
+    prov:used :dataset/nca3-epi-co2-r201307
+        prov:qualifiedAttribution [
+             a prov:attribution;
+             prov:agent "Kenneth_Kunkel";
+             prov:hadRole "scientist";
 
 :person/1025
    a prov:Person; a foaf:Person; a gcis:Agent;
    dcterms:identifier "1025";
    foaf:firstName "Kenneth";
-   foaf:givenName "Kenneth";
    foaf:lastName "Kunkel";
-   foaf:familyName "Kunkel";
    vivo:orcidId "0000-0001-6667-7047";
    gcis:hasURL "http://cicsnc.org/people/kenneth-kunkel/"^^xsd:anyURI;
    foaf:page "http://cicsnc.org/people/kenneth-kunkel/"^^xsd:anyURI.
