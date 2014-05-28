@@ -126,7 +126,7 @@ On July 31, 2013 Kenneth Kunkel, a scientist at CICS-NC, created the image <http
              prov:hadRole "scientist";
         ] .
    
-:/activity/26fc56f4-nca3-ncdc-gst-anomalies-r201307-process a gcis:Activity;    ## Activity 2
+:activity/26fc56f4-nca3-ncdc-gst-anomalies-r201307-process a gcis:Activity;    ## Activity 2
    dcterms:identifier "26fc56f4-nca3-epi-co2-r201307-process";
    prov:startedAtTime "not_available";
    prov:endedAtTime "not_available";   
@@ -159,7 +159,7 @@ On July 31, 2013 Kenneth Kunkel, a scientist at CICS-NC, created the image <http
    dwc:countryCode "US".
 
 :person/1009  ## person/1009
-a prov:Person; a foaf:Person; a gcis:Agent;   
+   a prov:Person; a foaf:Person; a gcis:Agent;   
    dcterms:identifier "1009";
    foaf:firstName "John";
    foaf:lastName "Walsh";
