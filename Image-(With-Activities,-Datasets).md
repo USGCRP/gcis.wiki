@@ -61,8 +61,19 @@ This example describes the creation of the image <http://data.globalchange.gov/i
     gcis:chapterNumber "2";
     dcterms:title "Our Changing Climate";
     gcis:chapterOf ":report/nca3/";
-    gcis:hasURL "http://nca2014.globalchange.gov/report/our-changing-climate/introduction".
-
+    gcis:hasURL "http://nca2014.globalchange.gov/report/our-changing-climate/introduction";
+    prov:wasAttributedTo :person/1009;
+                         :person/1008; 
+            prov:qualifiedAttribution [
+              a prov:Attribution;
+              prov:agent :person/1009;
+              prov:hadRole "Convening Lead Author"^^xsd:string;
+   ];
+             prov:qualifiedAttribution [
+              a prov:Attribution;
+              prov:agent :person/1008;
+              prov:hadRole "Convening Lead Author"^^xsd:string;
+   ];
    
           
                       
@@ -120,11 +131,28 @@ This example describes the creation of the image <http://data.globalchange.gov/i
    foaf:page "http://cicsnc.org/people/kenneth-kunkel/"^^xsd:anyURI;
    gcis:worksAt <:organization/cooperative-institute-climate-satellites-nc>. 
 
-<:organization/cooperative-institute-climate-satellites-nc>  ## K. Kunkel's orgs
+:organization/cooperative-institute-climate-satellites-nc  ## K. Kunkel's orgs
    a gcis:Organization, org:Organization, prov:Organization, foaf:Organization, gcis:Agent;
    dcterms:identifier "cics-nc";
    skos:prefLabel "Cooperative Institute for Climate and Satellites - NC";
    gcis:hasURL "http://www.cicsnc.org/"^^xsd:anyURI;
+   dwc:countryCode "US".
+
+:person/1009
+a prov:Person; a foaf:Person; a gcis:Agent;  ## person/1009 
+   dcterms:identifier "1009";
+   foaf:firstName "John";
+   foaf:lastName "Walsh";
+   vivo:orcidId "0000-0003-2424-5208";
+   gcis:hasURL "http://www.iarc.uaf.edu/people/jwalsh"^^xsd:anyURI;
+   foaf:page "http://cicsnc.org/people/kenneth-kunkel/"^^xsd:anyURI;
+   gcis:worksAt <:organization/cooperative-institute-climate-satellites-nc>. 
+
+<:organization/cooperative-institute-climate-satellites-nc>  ## person/1009 (John Walsh's) orgs
+   a gcis:Organization, org:Organization, prov:Organization, foaf:Organization, gcis:Agent;
+   dcterms:identifier "university-illinois";
+   skos:prefLabel "University of Illinois";
+   gcis:hasURL "http://illinois.edu"^^xsd:anyURI;
    dwc:countryCode "US".
 
 "US"  ## the US 
