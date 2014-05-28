@@ -190,6 +190,12 @@ a prov:Person; a foaf:Person; a gcis:Agent;  ## person/1008
    gcis:hasURL "http://illinois.edu"^^xsd:anyURI;
    dwc:countryCode "US".
 
+"Atmos_CO2_conc_1000-2012.xlsx\r\n1880-2012.csv\r\nCS_global temp and co2_1880-2012_original.xlsx\r\nCS_global temp and co2 1880-2012 V3.png"  ## output files
+   a prov:Entity.  
+
+"Mac OSX (darwin x86_64 m64)" 
+   a gcis:software; a dcmitype:software .
+
 
 "US"  ## the US 
    a prov:Entity;
