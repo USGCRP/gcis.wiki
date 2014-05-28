@@ -76,7 +76,17 @@ This example describes the creation of the image <http://data.globalchange.gov/i
    ];
     gcis:hasFinding ":finding/global-climate-is-changing"^^xsd:string.
           
-                      
+:finding/global-climate-is-changing  ## finding
+    a prov:Entity, gcis:Finding; 
+   dcterms:identifier "global-climate-is-changing"; 
+   rdfs:label "Global climate is changing and this change is apparent across a wide range of observations.          The global warming of the past 50 years is primarily due to human activities."^^xsd:string;   
+   gcis:isFindingOf :report/chapter/our-changing-climate;
+   gcis:confidence "high"^^xsd:string;
+   gcis:descriptionOfEvidenceBase "The Key Message and Supporting Text Summaries..."^^xsd:string;
+   rdf:rest "1";
+   gcis:findingProcess "Development of the Key Messages..."^^xsd:string;
+   gcis:newInformationAndRemainingUncertainties "Key Remaining Uncertainties Relate"^^xsd:string.
+                    
 :dataset/nca3-ncdc-gst-anomalies-r201307      ##dataset 1
    a dcmitype:dataset, prov:Entity, gcis:dataset;
    dcterms:title "NCDC Global Surface Temperature Anomalies";
@@ -104,24 +114,23 @@ This example describes the creation of the image <http://data.globalchange.gov/i
    gcis:hasTemporalExtents "1000-01-01T00:00:00 2012-12-31T23:59:59" .
    
 :activity/26fc56f4-nca3-epi-co2-r201307-process a gcis:Activity;  ## Activity 1
-    prov:wasAttributedTo: "Kenneth_Kunkel";
+    prov:wasAttributedTo: :person/1025;
     prov:used :dataset/nca3-epi-co2-r201307
         prov:qualifiedAttribution [
              a prov:attribution;
-             prov:agent Kenneth_Kunkel;
+             prov:agent :person/1025;
              prov:hadRole "scientist";
         ] .
    
-
 :/activity/26fc56f4-nca3-ncdc-gst-anomalies-r201307-process a gcis:Activity;    ## Activity 2
-    prov:wasAttributedTo: "Kenneth_Kunkel";
+    prov:wasAttributedTo: ":person/1025";
     prov:used :dataset/nca3-epi-co2-r201307
         prov:qualifiedAttribution [
              a prov:attribution;
-             prov:agent "Kenneth_Kunkel";
+             prov:agent ":person/1025";
              prov:hadRole "scientist";
 
-"Kenneth_Kunkel"   ## person behind the activity.  Note: K. Kunkel has URI /person/1025, not /person/kunkel
+:person/1025   ## person behind the activity.  Note: K. Kunkel has URI /person/1025, not /person/kunkel
    a prov:Person; a foaf:Person; a gcis:Agent;
    dcterms:identifier "1025";
    foaf:firstName "Kenneth";
@@ -173,4 +182,5 @@ a prov:Person; a foaf:Person; a gcis:Agent;  ## person/1008
 "US"  ## the US 
    a prov:Entity;
    foaf:name "United States of America"^^xsd:string.
+
    
