@@ -95,7 +95,7 @@ On July 31, 2013 Kenneth Kunkel, a scientist at CICS-NC, created the image <http
    a dcmitype:dataset, prov:Entity, gcis:dataset;
    dcterms:title "NCDC Global Surface Temperature Anomalies";
    dwc:year "2013"^^xsd:gYear;
-   gcis:hasURL "https://www.ncdc.noaa.gov/ersst/merge.php"^^xsd:anyURI.
+   gcis:hasURL "https://www.ncdc.noaa.gov/ersst/merge.php"^^xsd:anyURI;
    dcterms:description "The global time series is produced from the Smith and Reynolds blended land and ocean data set (Smith et al., 2008). Global-average anomalies are calculated on an annual time scale. The global anomalies are provided with respect to the period 1901-2000, the 20th century average.\r\n\r\nLand surface temperatures are from the Global Historical Climate Network-Monthly (GHCN-M). Sea surface temperatures are determined using the extended reconstructed sea surface temperature (ERSST) analysis. ERSST uses the most recently available International Comprehensive Ocean-Atmosphere Data Set (ICOADS) and statistical methods that allow stable reconstruction using sparse data. Due to very sparse data, no global averages are computed before 1880. With more observations after 1880, the signal is stronger and more consistent over time.\r\n\r\nhttps://www.ncdc.noaa.gov/monitoring-references/faq/anomalies.php";
 180.00; minimum_longitude: -180.00;";
    gcis:hasSpatialExtent "maximum_latitude: 90.00; minimum_latitude: -90.00; maximum_longitude: 180.00; minimum_longitude: -180.00;";
