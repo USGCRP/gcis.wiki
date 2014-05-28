@@ -75,7 +75,17 @@ This example describes the creation of the image <http://data.globalchange.gov/i
               prov:hadRole "Convening Lead Author"^^xsd:string;
    ];
     gcis:hasFinding ":finding/global-climate-is-changing"^^xsd:string.
-          
+
+:report/nca3    ## The NCA3 report
+    a prov:Entity, gcis:Report, bibo:Report, gcis:Publication;
+    dcterms:identifier "nca3";    
+    dcterms:title "Climate Change Impacts in the United States: The Third National Climate Assessment"^^xsd:string;
+    dcterms:description "The National Climate Assessment summarizes the impacts of climate change on the United States, now and in the future. A team of more than 300 experts guided by a 60-member Federal Advisory Committee produced the report, which was extensively reviewed by the public and experts, including federal agencies and a panel of the National Academy of Sciences."^^xsd:string;
+    dwc:year "2014"^^xsd:gYear;
+    gcis:hasURL "http://nca2014.globalchange.gov";
+    dcterms:type "assessment";
+    gcis:hasChapter :report/nca3/chapter/our-changing-climate/ .
+
 :finding/global-climate-is-changing  ## finding
     a prov:Entity, gcis:Finding; 
    dcterms:identifier "global-climate-is-changing"; 
