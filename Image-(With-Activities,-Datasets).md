@@ -159,8 +159,8 @@ On July 31, 2013 Kenneth Kunkel, a scientist at CICS-NC, created the image <http
    gcis:hasURL "http://www.cicsnc.org/"^^xsd:anyURI;
    dwc:countryCode "US".
 
-:person/1009
-a prov:Person; a foaf:Person; a gcis:Agent;  ## person/1009 
+:person/1009  ## person/1009
+a prov:Person; a foaf:Person; a gcis:Agent;   
    dcterms:identifier "1009";
    foaf:firstName "John";
    foaf:lastName "Walsh";
