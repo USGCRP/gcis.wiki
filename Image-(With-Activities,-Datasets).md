@@ -39,13 +39,13 @@ On July 31, 2013 Kenneth Kunkel, a scientist at CICS-NC, created the image <http
    dcterms:subject "temperature, carbon dioxide, global, observed"^^xsd:string.
 
 :report/nca3/chapter/our-changing-climate/figure/global-temperature-and-carbon-dioxide ##figure
-        a prov:Entity, a gcis:figure;
-        dcterms:identifier "global-temperature-and-carbon-dioxide";
-        dcterms:title "Global Temperature and Carbon Dioxide"^^xsd:string;
-        gcis:isFigureOf :report/nca3/chapter/our-changing-climate;
-        gcis:isFigureOf :report/nca3;
-        dcterms:hasPart :image/26fc56f4-b4e0-425b-adc8-14c6d961d558;
-        rdf:value "2.2"^^xsd:float;
+   a prov:Entity, a gcis:figure;
+   dcterms:identifier "global-temperature-and-carbon-dioxide";
+   dcterms:title "Global Temperature and Carbon Dioxide"^^xsd:string;
+   gcis:isFigureOf :report/nca3/chapter/our-changing-climate;
+   gcis:isFigureOf :report/nca3;
+   gcis:hasImage :image/26fc56f4-b4e0-425b-adc8-14c6d961d558;
+   rdf:value "2.2"^^xsd:float;
    gcis:hasCaption "Global annual average temperature (as measured over both land and oceans) has increased by more than 1.5°F (0.8°C) since 1880 (through 2012). Red bars show temperatures above the long-term average, and blue bars indicate temperatures below the long-term average. The black line shows atmospheric carbon dioxide (CO&lt;sub&gt;2&lt;/sub&gt;) concentration in parts per million (ppm). While there is a clear long-term global warming trend, some years do not show a temperature increase relative to the previous year, and some years show greater changes than others. These year-to-year fluctuations in temperature are due to natural processes, such as the effects of El Niños, La Niñas, and volcanic eruptions. (Figure source: updated from Karl et al. 2009&lt;tbib&gt;e251f590-177e-4ba6-8ed1-6f68b5e54c8a&lt;/tbib&gt;)."^^xsd:string;                  
    dcterms:created "2013-11-06T09:53:23"^^xsd:dateTime;                                    
    cito:cites "updated from Karl et al. 2009&lt;tbib&gt;e251f590-177e-4ba6-8ed1-6f68b5e54c8a&lt;/tbib&gt;".           
@@ -81,7 +81,7 @@ On July 31, 2013 Kenneth Kunkel, a scientist at CICS-NC, created the image <http
     gcis:hasChapter :report/nca3/chapter/our-changing-climate/ .
 
 :finding/global-climate-is-changing  ## the finding related to the chapter listed above
-    a prov:Entity, gcis:Finding; 
+   a prov:Entity, gcis:Finding; 
    dcterms:identifier "global-climate-is-changing"; 
    rdfs:label "Global climate is changing and this change is apparent across a wide range of observations.          The global warming of the past 50 years is primarily due to human activities."^^xsd:string;   
    gcis:isFindingOf :report/chapter/our-changing-climate;
@@ -175,7 +175,7 @@ On July 31, 2013 Kenneth Kunkel, a scientist at CICS-NC, created the image <http
    dwc:countryCode "US".
 
 :person/1008
-a prov:Person; a foaf:Person; a gcis:Agent;  ## person/1008 
+   a prov:Person; a foaf:Person; a gcis:Agent;  ## person/1008 
    dcterms:identifier "1008";
    foaf:firstName "Donald";
    foaf:lastName "Wuebbles";
@@ -183,7 +183,7 @@ a prov:Person; a foaf:Person; a gcis:Agent;  ## person/1008
    gcis:hasURL "http://www.atmos.illinois.edu/people/wuebbles.htm"^^xsd:anyURI;
    gcis:worksAt :organization/university-illinois. 
 
-:organization/cooperative-institute-climate-satellites-nc  ## same org for /person/1009 and /person/1008
+:organization/cooperative-institute-climate-satellites-nc ## identical orgs for /person/1009 & /person/1008
    a gcis:Organization, org:Organization, prov:Organization, foaf:Organization, gcis:Agent;
    dcterms:identifier "university-illinois";
    skos:prefLabel "University of Illinois";
