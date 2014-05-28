@@ -111,6 +111,13 @@ This example describes the creation of the image <http://data.globalchange.gov/i
    gcis:hasTemporalExtents "1000-01-01T00:00:00 2012-12-31T23:59:59" .
    
 :activity/26fc56f4-nca3-epi-co2-r201307-process a gcis:Activity;  ## Activity 1
+    dcterms:identifier "26fc56f4-nca3-ncdc-gst-anomalies-r201307-process"
+    prov:startedAtTime "n/a";
+    prov:endedAtTime "n/a";   
+    dcterms:SizeOrDuration "6 hours"^^xsd:string;   
+    fabio:DataFile "Atmos_CO2_conc_1000-2012.xlsx\r\n1880-2012.csv\r\nCS_global temp and co2_1880-2012_original.xlsx\r\nCS_global temp and co2 1880-2012 V3.png";
+    gcis:Software "Mac OSX (darwin x86_64 m64)";
+    meth:Methodology "No additional methods were applied." ;
     prov:wasAttributedTo: :person/1025;
     prov:used :dataset/nca3-epi-co2-r201307
         prov:qualifiedAttribution [
