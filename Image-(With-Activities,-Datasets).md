@@ -5,6 +5,7 @@ This example describes the creation of the image <http://data.globalchange.gov/i
 @prefix bibo: <http://purl.org/ontology/bibo/> . 
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix dcmitype: <http://purl.org/dc/dcmitype/> .
+@prefix fao: <http://www.fao.org/countryprofiles/geoinfo/geopolitical/resource/geopolitical.owl> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
 @prefix gcis: <http://data.globalchange.gov/gcis.owl#> .
 @prefix prov: <http://www.w3.org/ns/prov#> .
@@ -85,7 +86,7 @@ This example describes the creation of the image <http://data.globalchange.gov/i
    gcis:hasSpatialExtent "maximum_latitude: 90.00; minimum_latitude: -90.00; maximum_longitude: 180.00; minimum_longitude: -180.00;";
    gcis:hasTemporalExtents "1000-01-01T00:00:00 2012-12-31T23:59:59" .
    
-:activity/26fc56f4-nca3-epi-co2-r201307-process a gcis:Activity;
+:activity/26fc56f4-nca3-epi-co2-r201307-process a gcis:Activity;  ## Activity 1
     prov:wasAttributedTo: "Kenneth_Kunkel";
     prov:used :dataset/nca3-epi-co2-r201307
         prov:qualifiedAttribution [
@@ -95,23 +96,32 @@ This example describes the creation of the image <http://data.globalchange.gov/i
         ] .
    
 
-:/activity/26fc56f4-nca3-ncdc-gst-anomalies-r201307-process a gcis:Activity;
-    prov:wasAttributedTo: Kenneth_Kunkel;
+:/activity/26fc56f4-nca3-ncdc-gst-anomalies-r201307-process a gcis:Activity;    ## Activity 2
+    prov:wasAttributedTo: "Kenneth_Kunkel";
     prov:used :dataset/nca3-epi-co2-r201307
         prov:qualifiedAttribution [
              a prov:attribution;
              prov:agent "Kenneth_Kunkel";
              prov:hadRole "scientist";
 
-:person/1025
+"Kenneth_Kunkel"   ## person behind the activity.  Note: K. Kunkel has URI /person/1025, not /person/kunkel
    a prov:Person; a foaf:Person; a gcis:Agent;
    dcterms:identifier "1025";
    foaf:firstName "Kenneth";
    foaf:lastName "Kunkel";
    vivo:orcidId "0000-0001-6667-7047";
    gcis:hasURL "http://cicsnc.org/people/kenneth-kunkel/"^^xsd:anyURI;
-   foaf:page "http://cicsnc.org/people/kenneth-kunkel/"^^xsd:anyURI.
+   foaf:page "http://cicsnc.org/people/kenneth-kunkel/"^^xsd:anyURI;
+   gcis:worksAt <:organization/cooperative-institute-climate-satellites-nc>. 
 
-<https://www.ncdc.noaa.gov/ersst/merge.php> a prov:Entity, bibo:Webpage.
-<http://www.earth-policy.org/data_center/C23/> a prov:Entity, bibo:Webpage.
-<http://cicsnc.org/people/kenneth-kunkel/> a prov:Entity, bibo:Webpage.
+<:organization/cooperative-institute-climate-satellites-nc>  ## K. Kunkel's orgs
+   a gcis:Organization, org:Organization, prov:Organization, foaf:Organization, gcis:Agent;
+   dcterms:identifier "cics-nc";
+   skos:prefLabel "Cooperative Institute for Climate and Satellites - NC";
+   gcis:hasURL "http://www.cicsnc.org/"^^xsd:anyURI;
+   dwc:countryCode "US".
+
+"US"  ## the US 
+   a prov:Entity;
+   foaf:name "United States of America"^^xsd:string.
+   
