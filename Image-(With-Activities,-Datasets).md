@@ -74,7 +74,7 @@ This example describes the creation of the image <http://data.globalchange.gov/i
               prov:agent :person/1008;
               prov:hadRole "Convening Lead Author"^^xsd:string;
    ];
-   
+    gcis:hasFinding ":finding/global-climate-is-changing"^^xsd:string.
           
                       
 :dataset/nca3-ncdc-gst-anomalies-r201307      ##dataset 1
