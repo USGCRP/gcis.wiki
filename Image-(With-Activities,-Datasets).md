@@ -101,7 +101,6 @@ On July 31, 2013 Kenneth Kunkel, a scientist at CICS-NC, created the image <http
    gcis:hasSpatialExtent "maximum_latitude: 90.00; minimum_latitude: -90.00; maximum_longitude: 180.00; minimum_longitude: -180.00;";
    gcis:hasTemporalExtents "1880-01-01T00:00:00 2012-12-31T23:59:59" .
 
-
 :dataset/nca3-epi-co2-r201307  ## dataset 2
    a dcmitype:dataset,prov:Entity, gcis:dataset;
    dcterms:title "Earth Policy Institute Atmospheric Carbon Dioxide Concentration, 1000-2012";
