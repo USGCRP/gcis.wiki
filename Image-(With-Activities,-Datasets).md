@@ -5,7 +5,6 @@ This example describes the creation of the image <http://data.globalchange.gov/i
 @prefix bibo: <http://purl.org/ontology/bibo/> . 
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix dcmitype: <http://purl.org/dc/dcmitype/> .
-@prefix fao: <http://www.fao.org/countryprofiles/geoinfo/geopolitical/resource/geopolitical.owl> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
 @prefix gcis: <http://data.globalchange.gov/gcis.owl#> .
 @prefix prov: <http://www.w3.org/ns/prov#> .
@@ -20,12 +19,13 @@ This example describes the creation of the image <http://data.globalchange.gov/i
    a prov:Entity, gcis:Image, bibo:Image, gcis:Publication, dcmitype:Image;
    dcterms:identifier :26fc56f4-b4e0-425b-adc8-14c6d961d558;
    dcterms:title "Global Temperature and Carbon Dioxide"^^xsd:string;      
-   rdf:label "Global Temperature and Carbon Dioxide"^^xsd:string;
-   prov:label "Global Temperature and Carbon Dioxide"^^xsd:string;
    gcis:isImageOf <:report/nca3/chapter/our-changing-climate/figure/global-temperature-and-carbon-dioxide>;
-   dcterms:isPartOf <:/report/nca3/chapter/our-changing-climate/figure/global-temperature-and-carbon-dioxide>;
+   gcis:isImageOf <:report/nca3/chapter/our-changing-climate/>;
+   gcis:isImageOf <:report/nca3/>;
    dcterms:created "2013-07-31T14:30:05"^^xsd:dateTime;
    gcis:description "Carbon dioxide impacts temperatures"^^xsd:string;
+   prov:wasDerivedFrom :dataset/nca3-ncdc-gst-anomalies-r201307;
+   prov:wasDerivedFrom :dataset/nca3-epi-co2-r201307; 
    gcis:northBoundLatitude "90.00"^^xsd:float;
    dwc:decimalLatitude "90.00";
    geo:lat "90.00";
@@ -50,18 +50,24 @@ This example describes the creation of the image <http://data.globalchange.gov/i
         gcis:isFigureOf :report/nca3/chapter/our-changing-climate;
         dcterms:hasPart :image/26fc56f4-b4e0-425b-adc8-14c6d961d558;
         gcis:isFigureOf :report/nca3;
-        rdf:value "2.2"^^xsd:integer;
+        rdf:value "2.2"^^xsd:float;
    gcis:hasCaption "Global annual average temperature (as measured over both land and oceans) has increased by more than 1.5°F (0.8°C) since 1880 (through 2012). Red bars show temperatures above the long-term average, and blue bars indicate temperatures below the long-term average. The black line shows atmospheric carbon dioxide (CO&lt;sub&gt;2&lt;/sub&gt;) concentration in parts per million (ppm). While there is a clear long-term global warming trend, some years do not show a temperature increase relative to the previous year, and some years show greater changes than others. These year-to-year fluctuations in temperature are due to natural processes, such as the effects of El Niños, La Niñas, and volcanic eruptions. (Figure source: updated from Karl et al. 2009&lt;tbib&gt;e251f590-177e-4ba6-8ed1-6f68b5e54c8a&lt;/tbib&gt;)."^^xsd:string;                  
    dcterms:description "Global annual average temperature (as measured over both land and oceans) has increased by more than 1.5°F (0.8°C) since 1880 (through 2012). Red bars show temperatures above the long-term average, and blue bars indicate temperatures below the long-term average. The black line shows atmospheric carbon dioxide (CO&lt;sub&gt;2&lt;/sub&gt;) concentration in parts per million (ppm). While there is a clear long-term global warming trend, some years do not show a temperature increase relative to the previous year, and some years show greater changes than others. These year-to-year fluctuations in temperature are due to natural processes, such as the effects of El Niños, La Niñas, and volcanic eruptions. (Figure source: updated from Karl et al. 2009&lt;tbib&gt;e251f590-177e-4ba6-8ed1-6f68b5e54c8a&lt;/tbib&gt;)."^^xsd:string;
    dcterms:created "2013-11-06T09:53:23"^^xsd:dateTime;                                    
    cito:cites "updated from Karl et al. 2009&lt;tbib&gt;e251f590-177e-4ba6-8ed1-6f68b5e54c8a&lt;/tbib&gt;".           
     
-:image/26fc56f4-b4e0-425b-adc8-14c6d961d558  ##datasets
-        prov:wasDerivedFrom :dataset/nca3-ncdc-gst-anomalies-r201307;
-        prov:wasDerivedFrom :dataset/nca3-epi-co2-r201307.   
+:report/nca3/chapter/our-changing-climate/  ## chapter
+    dcterms:identifier "our-changing-climate";
+    gcis:chapterNumber "2";
+    dcterms:title "Our Changing Climate";
+    gcis:chapterOf ":report/nca3/";
+    gcis:hasURL "http://nca2014.globalchange.gov/report/our-changing-climate/introduction".
+
+   
+          
                       
 :dataset/nca3-ncdc-gst-anomalies-r201307      ##dataset 1
-   a dcmitype:dataset,prov:Entity, gcis:dataset;
+   a dcmitype:dataset, prov:Entity, gcis:dataset;
    dcterms:title "NCDC Global Surface Temperature Anomalies";
    prov:label "NCDC Global Surface Temperature Anomalies";
    rdfs:label "NCDC Global Surface Temperature Anomalies";
