@@ -42,9 +42,19 @@ This example describes the creation of the image <http://data.globalchange.gov/i
    gcis:endedAt "2012-12-31T23:59:59"^^xsd:dateTime;
    dcterms:subject "temperature, carbon dioxide, global, observed"^^xsd:string.
 
-:report/nca3/chapter/our-changing-climate/figure/global-temperature-and-carbon-dioxide a prov:Entity, a
-        gcis:figure. 
-
+:report/nca3/chapter/our-changing-climate/figure/global-temperature-and-carbon-dioxide ##figure
+        a prov:Entity, a gcis:figure;
+        dcterms:identifier ":global-temperature-and-carbon-dioxide";
+        dcterms:title "Global Temperature and Carbon Dioxide"^^xsd:string;
+        gcis:isFigureOf :report/nca3/chapter/our-changing-climate;
+        dcterms:hasPart :image/26fc56f4-b4e0-425b-adc8-14c6d961d558;
+        gcis:isFigureOf :report/nca3;
+        rdf:value "2.2"^^xsd:integer;
+   gcis:hasCaption "Global annual average temperature (as measured over both land and oceans) has increased by more than 1.5°F (0.8°C) since 1880 (through 2012). Red bars show temperatures above the long-term average, and blue bars indicate temperatures below the long-term average. The black line shows atmospheric carbon dioxide (CO&lt;sub&gt;2&lt;/sub&gt;) concentration in parts per million (ppm). While there is a clear long-term global warming trend, some years do not show a temperature increase relative to the previous year, and some years show greater changes than others. These year-to-year fluctuations in temperature are due to natural processes, such as the effects of El Niños, La Niñas, and volcanic eruptions. (Figure source: updated from Karl et al. 2009&lt;tbib&gt;e251f590-177e-4ba6-8ed1-6f68b5e54c8a&lt;/tbib&gt;)."^^xsd:string;                  
+   dcterms:description "Global annual average temperature (as measured over both land and oceans) has increased by more than 1.5°F (0.8°C) since 1880 (through 2012). Red bars show temperatures above the long-term average, and blue bars indicate temperatures below the long-term average. The black line shows atmospheric carbon dioxide (CO&lt;sub&gt;2&lt;/sub&gt;) concentration in parts per million (ppm). While there is a clear long-term global warming trend, some years do not show a temperature increase relative to the previous year, and some years show greater changes than others. These year-to-year fluctuations in temperature are due to natural processes, such as the effects of El Niños, La Niñas, and volcanic eruptions. (Figure source: updated from Karl et al. 2009&lt;tbib&gt;e251f590-177e-4ba6-8ed1-6f68b5e54c8a&lt;/tbib&gt;)."^^xsd:string;
+   dcterms:created "2013-11-06T09:53:23"^^xsd:dateTime;                                    
+   cito:cites "updated from Karl et al. 2009&lt;tbib&gt;e251f590-177e-4ba6-8ed1-6f68b5e54c8a&lt;/tbib&gt;".           
+    
 :image/26fc56f4-b4e0-425b-adc8-14c6d961d558
         prov:wasDerivedFrom :dataset/nca3-ncdc-gst-anomalies-r201307;
         prov:wasDerivedFrom :dataset/nca3-epi-co2-r201307.   
