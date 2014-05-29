@@ -43,7 +43,7 @@ On July 31, 2013, [Kenneth Kunkel](http://data.globalchange.gov/person/1025), a 
 
 :report/nca3/chapter/our-changing-climate/figure/global-temperature-and-carbon-dioxide ##The aforementioned
                                                                                  ## figure housing the image
-   a prov:Entity, a gcis:figure;
+   a prov:Entity, gcis:figure;
    dcterms:identifier "global-temperature-and-carbon-dioxide";
    dcterms:title "Global Temperature and Carbon Dioxide"^^xsd:string;
    gcis:isFigureOf :report/nca3/chapter/our-changing-climate;
@@ -151,7 +151,7 @@ On July 31, 2013, [Kenneth Kunkel](http://data.globalchange.gov/person/1025), a 
          ] .
 
 :person/1025   ## person behind the activity.  Note: K. Kunkel has URI /person/1025, not /person/kunkel
-   a prov:Person;, a foaf:Person, a gcis:Agent;
+   a prov:Person;, foaf:Person, gcis:Agent;
    dcterms:identifier "1025";
    foaf:firstName "Kenneth";
    foaf:lastName "Kunkel";
@@ -167,7 +167,7 @@ On July 31, 2013, [Kenneth Kunkel](http://data.globalchange.gov/person/1025), a 
    dwc:countryCode "US".
 
 :person/1009  ## person/1009
-   a prov:Person, a foaf:Person, a gcis:Agent;   
+   a prov:Person, foaf:Person, gcis:Agent;   
    dcterms:identifier "1009";
    foaf:firstName "John";
    foaf:lastName "Walsh";
@@ -183,7 +183,7 @@ On July 31, 2013, [Kenneth Kunkel](http://data.globalchange.gov/person/1025), a 
    dwc:countryCode "US".
 
 :person/1008
-   a prov:Person, a foaf:Person, a gcis:Agent;  ## person/1008 
+   a prov:Person, foaf:Person, gcis:Agent;  ## person/1008 
    dcterms:identifier "1008";
    foaf:firstName "Donald";
    foaf:lastName "Wuebbles";
