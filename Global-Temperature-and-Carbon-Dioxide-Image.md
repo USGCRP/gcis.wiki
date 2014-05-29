@@ -136,7 +136,7 @@ On July 31, 2013, [Kenneth Kunkel](http://data.globalchange.gov/person/1025), a 
    prov:startedAtTime "not_available";
    prov:endedAtTime "not_available";   
    dcterms:SizeOrDuration "6 hours"^^xsd:string;   
-   fabio:DataFile "Atmos_CO2_conc_1000-2012.xlsx\r\n1880-2012.csv\r\nCS_global temp and co2_1880-2012_original.xlsx\r\nCS_global temp and co2 1880-2012 V3.png";
+   fabio:DataFile "Atmos_CO2_conc_1000-2012.xlsx\r\n1880-2012.csv\r\nCS_global temp and co2_1880-2012_original.xlsx\r\nCS_global temp and co2 1880-2012 V3.png"; ## output datafiles
    gcis:Software "MAC OS X (darwin x86_64 m64)";
    meth:Methodology "No additional methods were applied." .
    prov:wasAttributedTo: ":person/1025";
