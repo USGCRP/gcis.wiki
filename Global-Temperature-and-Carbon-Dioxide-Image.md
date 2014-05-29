@@ -55,7 +55,7 @@ On July 31, 2013, [Kenneth Kunkel](http://data.globalchange.gov/person/1025), a 
    cito:cites "updated from Karl et al. 2009&lt;tbib&gt;e251f590-177e-4ba6-8ed1-6f68b5e54c8a&lt;/tbib&gt;".           
     
 :report/nca3/chapter/our-changing-climate/  ## the chapter in the NCA3 report in which the image is located
-    
+   a prov:Entity, gcis:Chapter, bibo:Chapter, gcis:Publication;
    dcterms:identifier "our-changing-climate";
    gcis:chapterNumber "2"^^xsd:integer;
    dcterms:title "Our Changing Climate"^^xsd:string;
