@@ -67,12 +67,13 @@ On July 31, 2013, [Kenneth Kunkel](http://data.globalchange.gov/person/1025), a 
               a prov:Attribution;
               prov:agent :person/1009;
               prov:hadRole "Convening Lead Author"^^xsd:string;
-   ];
+              ];
+
             prov:qualifiedAttribution [
               a prov:Attribution;
               prov:agent :person/1008;
               prov:hadRole "Convening Lead Author"^^xsd:string;
-   ];
+              ];
    gcis:hasFinding ":finding/global-climate-is-changing"^^xsd:string.
 
 :report/nca3    ## The NCA3 report described in first large batch of turtle above
@@ -131,7 +132,7 @@ On July 31, 2013, [Kenneth Kunkel](http://data.globalchange.gov/person/1025), a 
               a prov:attribution;
               prov:agent :person/1025;
               prov:hadRole "scientist";
-        ] .
+              ] .
    
 :activity/26fc56f4-nca3-ncdc-gst-anomalies-r201307-process a gcis:Activity;    ## Activity 2, the activity
                                                           ## by which the image was created using dataset 2
@@ -149,7 +150,7 @@ On July 31, 2013, [Kenneth Kunkel](http://data.globalchange.gov/person/1025), a 
               a prov:attribution;
               prov:agent :person/1025;
               prov:hadRole "scientist";
-         ] .
+              ] .
 
 :person/1025   ## person behind the activity.  Note: K. Kunkel has URI /person/1025, not /person/kunkel
    a prov:Person;, foaf:Person, gcis:Agent;
