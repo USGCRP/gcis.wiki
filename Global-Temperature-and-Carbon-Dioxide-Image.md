@@ -10,6 +10,7 @@ On July 31, 2013, [Kenneth Kunkel](http://data.globalchange.gov/person/1025), a 
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix dcmitype: <http://purl.org/dc/dcmitype/> .
 @prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix faogeopolitical: <http://www.fao.org/countryprofiles/geoinfo/geopolitical/resource/> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
 @prefix gcis: <http://data.globalchange.gov/gcis.owl#> .
 @prefix places: <http://purl.org/ontology/places#> .
@@ -201,14 +202,17 @@ On July 31, 2013, [Kenneth Kunkel](http://data.globalchange.gov/person/1025), a 
    a prov:Entity.  
 
 "Mac OSX (darwin x86_64 m64)" ## computing environment.  to be consistent with PROV-O standards, I will 
-                              ## replace literal with cool URIs once developed
+                              ## replace literal with cool URIs once developed in the API
    a dcmitype:InteractiveResource.
 
 "Microsoft Excel for Mac 2011 Version 14.3.9" ## software used in the two activities
+                                              ## to be consistent with PROV-O standards, I will 
+                                              ## replace literal with cool URIs once developed in the API
    a prov:Entity, gcis:software, dbpedia:software.
 
-"US"  ## the US 
+"US"                                           ## the US.  To be consistent with PROV-O standards, I will 
+                                              ## replace literal with cool URIs once developed in the API
    a prov:Entity, dbpedia:Country, places:country;
-   foaf:name "United States of America"^^xsd:string.
+   faogeopolitical:nameListEN "the United States of America"^^xsd:string.
 
    
