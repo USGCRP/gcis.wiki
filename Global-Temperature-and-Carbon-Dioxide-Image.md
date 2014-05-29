@@ -39,7 +39,8 @@ On July 31, 2013, [Kenneth Kunkel](http://data.globalchange.gov/person/1025), a 
    gcis:endedAt "2012-12-31T23:59:59"^^xsd:dateTime;
    dcterms:subject "temperature, carbon dioxide, global, observed"^^xsd:string.  ## attributes
 
-:report/nca3/chapter/our-changing-climate/figure/global-temperature-and-carbon-dioxide ##figure
+:report/nca3/chapter/our-changing-climate/figure/global-temperature-and-carbon-dioxide ##The aforementioned
+                                                                                 ## figure housing the image
    a prov:Entity, a gcis:figure;
    dcterms:identifier "global-temperature-and-carbon-dioxide";
    dcterms:title "Global Temperature and Carbon Dioxide"^^xsd:string;
@@ -51,7 +52,7 @@ On July 31, 2013, [Kenneth Kunkel](http://data.globalchange.gov/person/1025), a 
    dcterms:created "2013-11-06T09:53:23"^^xsd:dateTime;                                    
    cito:cites "updated from Karl et al. 2009&lt;tbib&gt;e251f590-177e-4ba6-8ed1-6f68b5e54c8a&lt;/tbib&gt;".           
     
-:report/nca3/chapter/our-changing-climate/  ## chapter
+:report/nca3/chapter/our-changing-climate/  ## the chapter in the NCA3 report in which the image is located
     dcterms:identifier "our-changing-climate";
     gcis:chapterNumber "2";
     dcterms:title "Our Changing Climate"^^xsd:string;
@@ -71,7 +72,7 @@ On July 31, 2013, [Kenneth Kunkel](http://data.globalchange.gov/person/1025), a 
    ];
     gcis:hasFinding ":finding/global-climate-is-changing"^^xsd:string.
 
-:report/nca3    ## The NCA3 report
+:report/nca3    ## The NCA3 report described in first large batch of turtle above
     a prov:Entity, gcis:Report, bibo:Report, gcis:Publication;
     dcterms:identifier "nca3";    
     dcterms:title "Climate Change Impacts in the United States: The Third National Climate Assessment"^^xsd:string;
@@ -92,7 +93,7 @@ On July 31, 2013, [Kenneth Kunkel](http://data.globalchange.gov/person/1025), a 
    gcis:findingProcess "Development of the Key Messages..."^^xsd:string;
    gcis:newInformationAndRemainingUncertainties "Key Remaining Uncertainties Relate"^^xsd:string.
                     
-:dataset/nca3-ncdc-gst-anomalies-r201307      ##dataset 1
+:dataset/nca3-ncdc-gst-anomalies-r201307      ##dataset 1 from which the image was derived.
    a dcmitype:dataset, prov:Entity, gcis:dataset;
    dcterms:title "NCDC Global Surface Temperature Anomalies";
    dwc:year "2013"^^xsd:gYear;
@@ -102,7 +103,7 @@ On July 31, 2013, [Kenneth Kunkel](http://data.globalchange.gov/person/1025), a 
    gcis:hasSpatialExtent "maximum_latitude: 90.00; minimum_latitude: -90.00; maximum_longitude: 180.00; minimum_longitude: -180.00;";
    gcis:hasTemporalExtents "1880-01-01T00:00:00 2012-12-31T23:59:59" .
 
-:dataset/nca3-epi-co2-r201307  ## dataset 2
+:dataset/nca3-epi-co2-r201307  ## dataset 2 from which the image was derived
    a dcmitype:dataset,prov:Entity, gcis:dataset;
    dcterms:title "Earth Policy Institute Atmospheric Carbon Dioxide Concentration, 1000-2012";
    gcis:hasURL "http://www.earth-policy.org/data_center/C23/"^^xsd:anyURI;
@@ -111,7 +112,8 @@ On July 31, 2013, [Kenneth Kunkel](http://data.globalchange.gov/person/1025), a 
    gcis:hasSpatialExtent "maximum_latitude: 90.00; minimum_latitude: -90.00; maximum_longitude: 180.00; minimum_longitude: -180.00;";
    gcis:hasTemporalExtents "1000-01-01T00:00:00 2012-12-31T23:59:59" .
    
-:activity/26fc56f4-nca3-ncdc-gst-anomalies-r201307-process a gcis:Activity;  ## Activity 1
+:activity/26fc56f4-nca3-ncdc-gst-anomalies-r201307-process a gcis:Activity;  ## Activity 1, the activity by 
+                                                             ## which the image was created using dataset 1
    dcterms:identifier "26fc56f4-nca3-ncdc-gst-anomalies-r201307-process";
    prov:startedAtTime "not_available";
    prov:endedAtTime "not_available";     
@@ -127,7 +129,8 @@ On July 31, 2013, [Kenneth Kunkel](http://data.globalchange.gov/person/1025), a 
              prov:hadRole "scientist";
         ] .
    
-:activity/26fc56f4-nca3-ncdc-gst-anomalies-r201307-process a gcis:Activity;    ## Activity 2
+:activity/26fc56f4-nca3-ncdc-gst-anomalies-r201307-process a gcis:Activity;    ## Activity 2, the activity
+                                                          ## by which the image was created using dataset 2
    dcterms:identifier "26fc56f4-nca3-epi-co2-r201307-process";
    prov:startedAtTime "not_available";
    prov:endedAtTime "not_available";   
@@ -199,7 +202,7 @@ On July 31, 2013, [Kenneth Kunkel](http://data.globalchange.gov/person/1025), a 
    a gcis:software; a dcmitype:software .
 
 "US"  ## the US 
-   a prov:Entity; a dbpedia:Country;
+   a prov:Entity, dbpedia:Country;
    foaf:name "United States of America"^^xsd:string.
 
    
