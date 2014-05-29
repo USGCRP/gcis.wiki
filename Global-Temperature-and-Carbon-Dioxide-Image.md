@@ -213,6 +213,6 @@ On July 31, 2013, [Kenneth Kunkel](http://data.globalchange.gov/person/1025), a 
 "US"                                           ## the US.  To be consistent with PROV-O standards, I will 
                                               ## replace literal with cool URIs once developed in the API
    a prov:Entity, dbpedia:Country, places:country;
-   faogeopolitical:nameListEN "the United States of America"^^xsd:string.
+   faogeopolitical:nameList "the United States of America"^^xsd:string.
 
    
