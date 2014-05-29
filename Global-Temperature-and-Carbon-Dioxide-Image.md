@@ -200,7 +200,7 @@ On July 31, 2013, [Kenneth Kunkel](http://data.globalchange.gov/person/1025), a 
 
 "Mac OSX (darwin x86_64 m64)" ## software.  to be consistent with PROV-O standards, I will replace literal
                               ##    with cool URIs once developed
-   a gcis:software; dbpedia:software, dcmitype:software .
+   a gcis:software; dbpedia:software, dcmitype:software.
 
 "US"  ## the US 
    a prov:Entity, dbpedia:Country, places:country;
