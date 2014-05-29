@@ -168,7 +168,7 @@ On July 31, 2013, [Kenneth Kunkel](http://data.globalchange.gov/person/1025), a 
    gcis:hasURL "http://www.cicsnc.org/"^^xsd:anyURI;
    dwc:countryCode "US".
 
-:person/1009  ## person/1009
+:person/1009                       ## person/1009
    a prov:Person, foaf:Person, gcis:Agent;   
    dcterms:identifier "1009";
    foaf:firstName "John";
@@ -184,8 +184,8 @@ On July 31, 2013, [Kenneth Kunkel](http://data.globalchange.gov/person/1025), a 
    gcis:hasURL "http://illinois.edu"^^xsd:anyURI;
    dwc:countryCode "US".
 
-:person/1008
-   a prov:Person, foaf:Person, gcis:Agent;  ## person/1008 
+:person/1008                       ## person/1008
+   a prov:Person, foaf:Person, gcis:Agent;   
    dcterms:identifier "1008";
    foaf:firstName "Donald";
    foaf:lastName "Wuebbles";
