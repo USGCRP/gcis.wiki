@@ -106,7 +106,7 @@ On July 31, 2013, [Kenneth Kunkel](http://data.globalchange.gov/person/1025), a 
    dcterms:title "Earth Policy Institute Atmospheric Carbon Dioxide Concentration, 1000-2012";
    gcis:hasURL "http://www.earth-policy.org/data_center/C23/"^^xsd:anyURI;
    dcterms:description "Atmospheric carbon dioxide concentration for the years 1000-2012.					\r\n\r\nSource: Compiled by Earth Policy Institute, with long term historical data from Worldwatch Institute, based on Thomas A. Boden et al., Trends &#39;93: A Compendium of Data on Global Change (Oak Ridge, TN: Oak Ridge National Laboratory, September 1994), and J.T. Houghton et al., eds., Climate Change 1995: The Science of Climate Change, Contribution of Working Group I to the Second Assessment Report of the Intergovernmental Panel on Climate Change (New York: Cambridge University Press, 1996); 1959 to 2012 from National Oceanic and Atmospheric Administration Earth System Research Laboratory, \&quot;Mauna Loa CO2 Annual Mean Data,\&quot; at www.esrl.noaa.gov/gmd/ccgg/trends/co2_data_mlo.html, updated 5 June 2013.";
-   dwc:year "2013"^^xsd:gYear;
+   dwc:year "2013"^^xsd:gYear; 
    gcis:hasSpatialExtent "maximum_latitude: 90.00; minimum_latitude: -90.00; maximum_longitude: 180.00; minimum_longitude: -180.00;";
    gcis:hasTemporalExtents "1000-01-01T00:00:00 2012-12-31T23:59:59" .
    
@@ -193,7 +193,8 @@ On July 31, 2013, [Kenneth Kunkel](http://data.globalchange.gov/person/1025), a 
 "Atmos_CO2_conc_1000-2012.xlsx\r\n1880-2012.csv\r\nCS_global temp and co2_1880-2012_original.xlsx\r\nCS_global temp and co2 1880-2012 V3.png"  ## output files
    a prov:Entity.  
 
-"Mac OSX (darwin x86_64 m64)" 
+"Mac OSX (darwin x86_64 m64)" ## software.  to be consistent with PROV-O standards, I will replace literal
+                              ##    with cool URIs once developed
    a gcis:software; a dcmitype:software .
 
 "US"  ## the US 
