@@ -24,20 +24,20 @@ On July 31, 2013, [Kenneth Kunkel](http://data.globalchange.gov/person/1025), a 
    dcterms:identifier "26fc56f4-b4e0-425b-adc8-14c6d961d55";
    dcterms:title "Global Temperature and Carbon Dioxide"^^xsd:string;      
    gcis:isImageOf :report/nca3/chapter/our-changing-climate/figure/global-temperature-and-carbon-dioxide;
-   gcis:isImageOf :report/nca3/chapter/our-changing-climate/;
-   gcis:isImageOf :report/nca3/;
+   gcis:isImageOf :report/nca3/chapter/our-changing-climate/;  ## chapter housing image
+   gcis:isImageOf :report/nca3/;                               ## report (having chapter) housing image
    dcterms:created "2013-07-31T14:30:05"^^xsd:dateTime;
-   gcis:description "Carbon dioxide impacts temperatures"^^xsd:string;
-   prov:wasDerivedFrom :dataset/nca3-ncdc-gst-anomalies-r201307;
-   prov:wasDerivedFrom :dataset/nca3-epi-co2-r201307; 
-   gcis:northBoundLatitude "90.00"^^xsd:float;
+   gcis:description "Carbon dioxide impacts temperatures"^^xsd:string;  
+   prov:wasDerivedFrom :dataset/nca3-ncdc-gst-anomalies-r201307;  ## image derived from a dataset
+   prov:wasDerivedFrom :dataset/nca3-epi-co2-r201307;             ## image derived from a second dataset
+   gcis:northBoundLatitude "90.00"^^xsd:float;    ## max and min. coordinates for area represented by image
    gcis:southBoundLatitude "-90.00^^"xsd:float;
    gcis:westBoundLongitude "180.00"^^xsd:float;
    gcis:eastBoundLongitude "-180.00"^^xsd:float;
    dcterms:dateSubmitted "n/a"^^xsd:date;
-   gcis:startedAt "1880-01-01T00:00:00"^^xsd:dateTime;
+   gcis:startedAt "1880-01-01T00:00:00"^^xsd:dateTime; ## temporal domain for contents in image
    gcis:endedAt "2012-12-31T23:59:59"^^xsd:dateTime;
-   dcterms:subject "temperature, carbon dioxide, global, observed"^^xsd:string.
+   dcterms:subject "temperature, carbon dioxide, global, observed"^^xsd:string.  ## attributes
 
 :report/nca3/chapter/our-changing-climate/figure/global-temperature-and-carbon-dioxide ##figure
    a prov:Entity, a gcis:figure;
