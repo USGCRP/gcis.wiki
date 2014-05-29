@@ -1,4 +1,4 @@
-This example describes the creation of the image <http://data.globalchange.gov/image/26fc56f4-b4e0-425b-adc8-14c6d961d558>. ![](http://data.globalchange.gov/assets/22/05/f91f3e0f9de762a469592dc44804/.thumb-fca6de6f-6e79-4937-9aff-984939354c79.png)
+![](http://data.globalchange.gov/assets/22/05/f91f3e0f9de762a469592dc44804/.thumb-fca6de6f-6e79-4937-9aff-984939354c79.png)
 
 On July 31, 2013 Kenneth Kunkel, a scientist at CICS-NC, created the image <http://data.globalchange.gov/image/26fc56f4-b4e0-425b-adc8-14c6d961d558>, which appears in Chapter 2 of the Third National Climate Assessment, both of which have various authors.  The image was created from datasets <http://data.globalchange.gov/dataset/nca3-ncdc-gst-anomalies-r201307> (from NOAA) and <http://data.globalchange.gov/dataset/nca3-epi-co2-r201307> (from the Earth Policy Institute), using the activities <http://data.globalchange.gov/activity/26fc56f4-nca3-ncdc-gst-anomalies-r201307-process> and <http://data.globalchange.gov/activity/26fc56f4-nca3-epi-co2-r201307-process>, respectively.  These activities were performed in a Mac OX X environment and each took 6 hours to perform.  
 
