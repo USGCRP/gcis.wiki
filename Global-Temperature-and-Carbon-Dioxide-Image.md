@@ -58,7 +58,7 @@ On July 31, 2013, [Kenneth Kunkel](http://data.globalchange.gov/person/1025), a 
     dcterms:identifier "our-changing-climate";
     gcis:chapterNumber "2";
     dcterms:title "Our Changing Climate"^^xsd:string;
-    gcis:chapterOf :report/nca3/;
+    gcis:ischapterOf :report/nca3/;
     gcis:hasURL "http://nca2014.globalchange.gov/report/our-changing-climate/introduction";
     prov:wasAttributedTo :person/1009;
                          :person/1008; 
