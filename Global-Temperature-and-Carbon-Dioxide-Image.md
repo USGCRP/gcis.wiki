@@ -119,7 +119,9 @@ On July 31, 2013, [Kenneth Kunkel](http://data.globalchange.gov/person/1025), a 
    prov:startedAtTime "not_available";
    prov:endedAtTime "not_available";     
    dcterms:SizeOrDuration "6 hours"^^xsd:string;   
-   fabio:DataFile "Atmos_CO2_conc_1000-2012.xlsx\r\n1880-2012.csv\r\nCS_global temp and co2_1880-2012_original.xlsx\r\nCS_global temp and co2 1880-2012 V3.png";
+   fabio:DataFile "Atmos_CO2_conc_1000-2012.xlsx\r\n1880-2012.csv\r\nCS_global temp and co2_1880-2012_original.xlsx\r\nCS_global temp and co2 1880-2012 V3.png"; ## names of output datafiles
+   dcmitype:InteractiveResource "MAC OS X (darwin x86_64 m64)"^^xsd:string;
+   gcis:software: "Microsoft Excel for Mac 2011 Version 14.3.9"^^xsd:string;
    gcis:Software "Mac OSX (darwin x86_64 m64)";
    meth:Methodology "No additional methods were applied." .
    prov:wasAttributedTo: :person/1025;
@@ -136,8 +138,9 @@ On July 31, 2013, [Kenneth Kunkel](http://data.globalchange.gov/person/1025), a 
    prov:startedAtTime "not_available";
    prov:endedAtTime "not_available";   
    dcterms:SizeOrDuration "6 hours"^^xsd:string;   
-   fabio:DataFile "Atmos_CO2_conc_1000-2012.xlsx\r\n1880-2012.csv\r\nCS_global temp and co2_1880-2012_original.xlsx\r\nCS_global temp and co2 1880-2012 V3.png"; ## output datafiles
-   gcis:Software "MAC OS X (darwin x86_64 m64)";
+   fabio:DataFile "Atmos_CO2_conc_1000-2012.xlsx\r\n1880-2012.csv\r\nCS_global temp and co2_1880-2012_original.xlsx\r\nCS_global temp and co2 1880-2012 V3.png"; ## names of output datafiles
+   dcmitype:InteractiveResource "MAC OS X (darwin x86_64 m64)"^^xsd:string;
+   gcis:software: "Microsoft Excel for Mac 2011 Version 14.3.9"^^xsd:string;
    meth:Methodology "No additional methods were applied." .
    prov:wasAttributedTo: ":person/1025";
    prov:used :dataset/nca3-epi-co2-r201307
@@ -198,9 +201,12 @@ On July 31, 2013, [Kenneth Kunkel](http://data.globalchange.gov/person/1025), a 
 "Atmos_CO2_conc_1000-2012.xlsx\r\n1880-2012.csv\r\nCS_global temp and co2_1880-2012_original.xlsx\r\nCS_global temp and co2 1880-2012 V3.png"  ## output files
    a prov:Entity.  
 
-"Mac OSX (darwin x86_64 m64)" ## software.  to be consistent with PROV-O standards, I will replace literal
-                              ##    with cool URIs once developed
-   a gcis:software; dbpedia:software, dcmitype:software.
+"Mac OSX (darwin x86_64 m64)" ## computing environment.  to be consistent with PROV-O standards, I will 
+                              ## replace literal with cool URIs once developed
+   a gcis:software; dbpedia:software, dcmitype:InteractiveResource.
+
+"Microsoft Excel for Mac 2011 Version 14.3.9" ## software used in the two activities
+   a prov:Entity, gcis:software, dbpedia:software.
 
 "US"  ## the US 
    a prov:Entity, dbpedia:Country, places:country;
