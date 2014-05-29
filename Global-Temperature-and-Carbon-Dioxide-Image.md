@@ -56,7 +56,7 @@ On July 31, 2013, [Kenneth Kunkel](http://data.globalchange.gov/person/1025), a 
     
 :report/nca3/chapter/our-changing-climate/  ## the chapter in the NCA3 report in which the image is located
     dcterms:identifier "our-changing-climate";
-    gcis:chapterNumber "2";
+    gcis:chapterNumber "2"^^xsd:integer;
     dcterms:title "Our Changing Climate"^^xsd:string;
     gcis:ischapterOf :report/nca3/;
     gcis:hasURL "http://nca2014.globalchange.gov/report/our-changing-climate/introduction";
