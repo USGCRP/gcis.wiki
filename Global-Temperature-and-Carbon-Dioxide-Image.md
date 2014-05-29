@@ -12,6 +12,7 @@ On July 31, 2013, [Kenneth Kunkel](http://data.globalchange.gov/person/1025), a 
 @prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
 @prefix gcis: <http://data.globalchange.gov/gcis.owl#> .
+@prefix places: <http://purl.org/ontology/places#> .
 @prefix prov: <http://www.w3.org/ns/prov#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -202,7 +203,7 @@ On July 31, 2013, [Kenneth Kunkel](http://data.globalchange.gov/person/1025), a 
    a gcis:software; dbpedia:software, dcmitype:software .
 
 "US"  ## the US 
-   a prov:Entity, dbpedia:Country;
+   a prov:Entity, dbpedia:Country, places:country;
    foaf:name "United States of America"^^xsd:string.
 
    
