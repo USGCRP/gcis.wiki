@@ -127,10 +127,10 @@ On July 31, 2013, [Kenneth Kunkel](http://data.globalchange.gov/person/1025), a 
    meth:Methodology "No additional methods were applied." .
    prov:wasAttributedTo: :person/1025;
    prov:used :dataset/nca3-epi-co2-r201307
-        prov:qualifiedAttribution [
-             a prov:attribution;
-             prov:agent :person/1025;
-             prov:hadRole "scientist";
+            prov:qualifiedAttribution [
+              a prov:attribution;
+              prov:agent :person/1025;
+              prov:hadRole "scientist";
         ] .
    
 :activity/26fc56f4-nca3-ncdc-gst-anomalies-r201307-process a gcis:Activity;    ## Activity 2, the activity
@@ -145,10 +145,10 @@ On July 31, 2013, [Kenneth Kunkel](http://data.globalchange.gov/person/1025), a 
    meth:Methodology "No additional methods were applied." .
    prov:wasAttributedTo: ":person/1025";
    prov:used :dataset/nca3-epi-co2-r201307
-        prov:qualifiedAttribution [
-             a prov:attribution;
-             prov:agent :person/1025;
-             prov:hadRole "scientist";
+            prov:qualifiedAttribution [
+              a prov:attribution;
+              prov:agent :person/1025;
+              prov:hadRole "scientist";
          ] .
 
 :person/1025   ## person behind the activity.  Note: K. Kunkel has URI /person/1025, not /person/kunkel
