@@ -1,10 +1,6 @@
 This example describes the creation of the image <http://data.globalchange.gov/image/26fc56f4-b4e0-425b-adc8-14c6d961d558>.
 ![](http://data.globalchange.gov/assets/22/05/f91f3e0f9de762a469592dc44804/.thumb-fca6de6f-6e79-4937-9aff-984939354c79.png)
 
-{{{{{{
-  alice->bob: Test
-  bob->alice: Test response
-}}}}}}
 
 ```
 @prefix dcterms: <http://purl.org/dc/terms/> .
