@@ -151,7 +151,7 @@ On July 31, 2013, [Kenneth Kunkel](http://data.globalchange.gov/person/1025), a 
          ] .
 
 :person/1025   ## person behind the activity.  Note: K. Kunkel has URI /person/1025, not /person/kunkel
-   a prov:Person; a foaf:Person; a gcis:Agent;
+   a prov:Person;, a foaf:Person, a gcis:Agent;
    dcterms:identifier "1025";
    foaf:firstName "Kenneth";
    foaf:lastName "Kunkel";
@@ -167,7 +167,7 @@ On July 31, 2013, [Kenneth Kunkel](http://data.globalchange.gov/person/1025), a 
    dwc:countryCode "US".
 
 :person/1009  ## person/1009
-   a prov:Person; a foaf:Person; a gcis:Agent;   
+   a prov:Person, a foaf:Person, a gcis:Agent;   
    dcterms:identifier "1009";
    foaf:firstName "John";
    foaf:lastName "Walsh";
@@ -183,7 +183,7 @@ On July 31, 2013, [Kenneth Kunkel](http://data.globalchange.gov/person/1025), a 
    dwc:countryCode "US".
 
 :person/1008
-   a prov:Person; a foaf:Person; a gcis:Agent;  ## person/1008 
+   a prov:Person, a foaf:Person, a gcis:Agent;  ## person/1008 
    dcterms:identifier "1008";
    foaf:firstName "Donald";
    foaf:lastName "Wuebbles";
