@@ -102,7 +102,7 @@ On July 31, 2013, [Kenneth Kunkel](http://data.globalchange.gov/person/1025), a 
    a dcat:dataset, dcmitype:dataset, gcis:dataset, prov:Entity;
    dcterms:title "NCDC Global Surface Temperature Anomalies";
    dcterms:issued "2013"^^xsd:gYear;
-   gcis:hasURL "https://www.ncdc.noaa.gov/ersst/merge.php"^^xsd:anyURI;
+   gcis:accessURL "https://www.ncdc.noaa.gov/ersst/merge.php"^^xsd:anyURI;
    dcterms:description "The global time series is produced from the Smith and Reynolds blended land and ocean data set (Smith et al., 2008). Global-average anomalies are calculated on an annual time scale. The global anomalies are provided with respect to the period 1901-2000, the 20th century average.\r\n\r\nLand surface temperatures are from the Global Historical Climate Network-Monthly (GHCN-M). Sea surface temperatures are determined using the extended reconstructed sea surface temperature (ERSST) analysis. ERSST uses the most recently available International Comprehensive Ocean-Atmosphere Data Set (ICOADS) and statistical methods that allow stable reconstruction using sparse data. Due to very sparse data, no global averages are computed before 1880. With more observations after 1880, the signal is stronger and more consistent over time.\r\n\r\nhttps://www.ncdc.noaa.gov/monitoring-references/faq/anomalies.php";
 180.00; minimum_longitude: -180.00;";
    gcis:hasSpatialExtent "maximum_latitude: 90.00; minimum_latitude: -90.00; maximum_longitude: 180.00; minimum_longitude: -180.00;";
@@ -111,7 +111,7 @@ On July 31, 2013, [Kenneth Kunkel](http://data.globalchange.gov/person/1025), a 
 :dataset/nca3-epi-co2-r201307  ## dataset 2 from which the image was derived
    a dcat:dataset, dcmitype:dataset, gcis:dataset, prov:Entity;
    dcterms:title "Earth Policy Institute Atmospheric Carbon Dioxide Concentration, 1000-2012";
-   gcis:hasURL "http://www.earth-policy.org/data_center/C23/"^^xsd:anyURI;
+   gcis:accessURL "http://www.earth-policy.org/data_center/C23/"^^xsd:anyURI;
    dcterms:description "Atmospheric carbon dioxide concentration for the years 1000-2012.					\r\n\r\nSource: Compiled by Earth Policy Institute, with long term historical data from Worldwatch Institute, based on Thomas A. Boden et al., Trends &#39;93: A Compendium of Data on Global Change (Oak Ridge, TN: Oak Ridge National Laboratory, September 1994), and J.T. Houghton et al., eds., Climate Change 1995: The Science of Climate Change, Contribution of Working Group I to the Second Assessment Report of the Intergovernmental Panel on Climate Change (New York: Cambridge University Press, 1996); 1959 to 2012 from National Oceanic and Atmospheric Administration Earth System Research Laboratory, \&quot;Mauna Loa CO2 Annual Mean Data,\&quot; at www.esrl.noaa.gov/gmd/ccgg/trends/co2_data_mlo.html, updated 5 June 2013.";
    dcterms:issued "2013"^^xsd:gYear; 
    gcis:hasSpatialExtent "maximum_latitude: 90.00; minimum_latitude: -90.00; maximum_longitude: 180.00; minimum_longitude: -180.00;";
