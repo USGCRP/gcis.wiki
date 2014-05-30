@@ -106,7 +106,7 @@ On July 31, 2013, [Kenneth Kunkel](http://data.globalchange.gov/person/1025), a 
    dcterms:description "The global time series is produced from the Smith and Reynolds blended land and ocean data set (Smith et al., 2008). Global-average anomalies are calculated on an annual time scale. The global anomalies are provided with respect to the period 1901-2000, the 20th century average.\r\n\r\nLand surface temperatures are from the Global Historical Climate Network-Monthly (GHCN-M). Sea surface temperatures are determined using the extended reconstructed sea surface temperature (ERSST) analysis. ERSST uses the most recently available International Comprehensive Ocean-Atmosphere Data Set (ICOADS) and statistical methods that allow stable reconstruction using sparse data. Due to very sparse data, no global averages are computed before 1880. With more observations after 1880, the signal is stronger and more consistent over time.\r\n\r\nhttps://www.ncdc.noaa.gov/monitoring-references/faq/anomalies.php";
 180.00; minimum_longitude: -180.00;";
    gcis:hasSpatialExtent "maximum_latitude: 90.00; minimum_latitude: -90.00; maximum_longitude: 180.00; minimum_longitude: -180.00;";
-   gcis:hasTemporalExtents "1880-01-01T00:00:00 2012-12-31T23:59:59" .
+   gcis:hasTemporalExtents "1880-01-01T00:00:00 2012-12-31T23:59:59".
 
 :dataset/nca3-epi-co2-r201307  ## dataset 2 from which the image was derived
    a dcat:dataset, dcmitype:dataset, gcis:dataset, prov:Entity;
@@ -115,7 +115,7 @@ On July 31, 2013, [Kenneth Kunkel](http://data.globalchange.gov/person/1025), a 
    dcterms:description "Atmospheric carbon dioxide concentration for the years 1000-2012.					\r\n\r\nSource: Compiled by Earth Policy Institute, with long term historical data from Worldwatch Institute, based on Thomas A. Boden et al., Trends &#39;93: A Compendium of Data on Global Change (Oak Ridge, TN: Oak Ridge National Laboratory, September 1994), and J.T. Houghton et al., eds., Climate Change 1995: The Science of Climate Change, Contribution of Working Group I to the Second Assessment Report of the Intergovernmental Panel on Climate Change (New York: Cambridge University Press, 1996); 1959 to 2012 from National Oceanic and Atmospheric Administration Earth System Research Laboratory, \&quot;Mauna Loa CO2 Annual Mean Data,\&quot; at www.esrl.noaa.gov/gmd/ccgg/trends/co2_data_mlo.html, updated 5 June 2013.";
    dwc:year "2013"^^xsd:gYear; 
    gcis:hasSpatialExtent "maximum_latitude: 90.00; minimum_latitude: -90.00; maximum_longitude: 180.00; minimum_longitude: -180.00;";
-   gcis:hasTemporalExtents "1000-01-01T00:00:00 2012-12-31T23:59:59" .
+   gcis:hasTemporalExtents "1000-01-01T00:00:00 2012-12-31T23:59:59".
    
 :activity/26fc56f4-nca3-ncdc-gst-anomalies-r201307-process a gcis:Activity;  ## Activity 1, the activity by 
                                                              ## which the image was created using dataset 1
@@ -126,7 +126,7 @@ On July 31, 2013, [Kenneth Kunkel](http://data.globalchange.gov/person/1025), a 
    fabio:DataFile "Atmos_CO2_conc_1000-2012.xlsx\r\n1880-2012.csv\r\nCS_global temp and co2_1880-2012_original.xlsx\r\nCS_global temp and co2 1880-2012 V3.png"; ## names of output datafiles
    dcmitype:InteractiveResource "MAC OS X (darwin x86_64 m64)"^^xsd:string;
    gcis:software: "Microsoft Excel for Mac 2011 Version 14.3.9"^^xsd:string;
-   meth:Methodology "No additional methods were applied." .
+   meth:Methodology "No additional methods were applied.".
    prov:wasAttributedTo: :person/1025;
    prov:used :dataset/nca3-epi-co2-r201307
             prov:qualifiedAttribution [
