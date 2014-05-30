@@ -98,7 +98,7 @@ On July 31, 2013, [Kenneth Kunkel](http://data.globalchange.gov/person/1025), a 
    gcis:newInformationAndRemainingUncertainties "Key Remaining Uncertainties Relate"^^xsd:string.
                     
 :dataset/nca3-ncdc-gst-anomalies-r201307      ##dataset 1 from which the image was derived.
-   a dcmitype:dataset, gcis:dataset, prov:Entity;
+   a dcat:dataset, dcmitype:dataset, gcis:dataset, prov:Entity;
    dcterms:title "NCDC Global Surface Temperature Anomalies";
    dwc:year "2013"^^xsd:gYear;
    gcis:hasURL "https://www.ncdc.noaa.gov/ersst/merge.php"^^xsd:anyURI;
@@ -108,7 +108,7 @@ On July 31, 2013, [Kenneth Kunkel](http://data.globalchange.gov/person/1025), a 
    gcis:hasTemporalExtents "1880-01-01T00:00:00 2012-12-31T23:59:59" .
 
 :dataset/nca3-epi-co2-r201307  ## dataset 2 from which the image was derived
-   a dcmitype:dataset, gcis:dataset, prov:Entity;
+   a dcat:dataset, dcmitype:dataset, gcis:dataset, prov:Entity;
    dcterms:title "Earth Policy Institute Atmospheric Carbon Dioxide Concentration, 1000-2012";
    gcis:hasURL "http://www.earth-policy.org/data_center/C23/"^^xsd:anyURI;
    dcterms:description "Atmospheric carbon dioxide concentration for the years 1000-2012.					\r\n\r\nSource: Compiled by Earth Policy Institute, with long term historical data from Worldwatch Institute, based on Thomas A. Boden et al., Trends &#39;93: A Compendium of Data on Global Change (Oak Ridge, TN: Oak Ridge National Laboratory, September 1994), and J.T. Houghton et al., eds., Climate Change 1995: The Science of Climate Change, Contribution of Working Group I to the Second Assessment Report of the Intergovernmental Panel on Climate Change (New York: Cambridge University Press, 1996); 1959 to 2012 from National Oceanic and Atmospheric Administration Earth System Research Laboratory, \&quot;Mauna Loa CO2 Annual Mean Data,\&quot; at www.esrl.noaa.gov/gmd/ccgg/trends/co2_data_mlo.html, updated 5 June 2013.";
