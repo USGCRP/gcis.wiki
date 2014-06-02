@@ -37,7 +37,6 @@ On July 31, 2013, [Kenneth Kunkel](http://data.globalchange.gov/person/1025), a 
    gcis:southBoundLatitude "-90.00^^"xsd:float;
    gcis:westBoundLongitude "180.00"^^xsd:float;
    gcis:eastBoundLongitude "-180.00"^^xsd:float;
-   dcterms:dateSubmitted "n/a"^^xsd:date;
    gcis:startedAt "1880-01-01T00:00:00"^^xsd:dateTime; ## temporal domain for contents in image
    gcis:endedAt "2012-12-31T23:59:59"^^xsd:dateTime;
    dcterms:subject "temperature, carbon dioxide, global, observed"^^xsd:string.  ## attributes
@@ -186,7 +185,6 @@ On July 31, 2013, [Kenneth Kunkel](http://data.globalchange.gov/person/1025), a 
    dcterms:identifier "1008";
    foaf:firstName "Donald";
    foaf:lastName "Wuebbles";
-   vivo:orcidId "N/A";
    gcis:hasURL "http://www.atmos.illinois.edu/people/wuebbles.htm"^^xsd:anyURI;
    gcis:worksAt :organization/university-illinois. 
 
