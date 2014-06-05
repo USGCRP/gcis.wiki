@@ -22,13 +22,13 @@ On July 31, 2013, [Kenneth Kunkel](http://data.globalchange.gov/person/1025), a 
 @prefix vivo: <http://vivoweb.org/ontology/core#> .
 @base <http://data.globalchange.gov/> .
 
-<image/26fc56f4-b4e0-425b-adc8-14c6d961d558>
-   a prov:Entity, gcis:Image, bibo:Image, gcis:Publication, dcmitype:Image;
-   dcterms:identifier "26fc56f4-b4e0-425b-adc8-14c6d961d55";
+<report/nca3/chapter/our-changing-climate/figure/global-temperature-and-carbon-dioxide> ##The aforementioned figure housing the image
+   a prov:Entity, gcis:figure;
+   dcterms:identifier "global-temperature-and-carbon-dioxide";
    dcterms:title "Global Temperature and Carbon Dioxide"^^xsd:string;      
    gcis:isImageOf <report/nca3/chapter/our-changing-climate/figure/global-temperature-and-carbon-dioxide>;
    gcis:isImageOf <report/nca3/chapter/our-changing-climate>;  ## chapter housing image
-   gcis:isImageOf <report/nca3>;                               ## report (having chapter) housing image
+   gcis:isImageOf <report/nca3>;
    dcterms:created "2013-07-31T14:30:05"^^xsd:dateTime;
    gcis:description "Carbon dioxide impacts temperatures"^^xsd:string;  
    prov:wasDerivedFrom <dataset/nca3-ncdc-gst-anomalies-r201307>;  ## image derived from a dataset
