@@ -88,11 +88,11 @@ On July 31, 2013, [Kenneth Kunkel](http://data.globalchange.gov/person/1025), a 
    dcterms:type "assessment";
    gcis:hasChapter <report/nca3/chapter/our-changing-climate> .
 
-:finding/global-climate-is-changing  ## the finding related to the chapter listed above
-   a prov:Entity, gcis:Finding; 
+<finding/global-climate-is-changing>  ## the finding related to the chapter listed above
+   a prov:Entity, gcis:finding; 
    dcterms:identifier "global-climate-is-changing"; 
-   rdfs:label "Global climate is changing and this change is apparent across a wide range of observations.          The global warming of the past 50 years is primarily due to human activities."^^xsd:string;   
-   gcis:isFindingOf :report/chapter/our-changing-climate;
+   rdfs:label "Global climate is changing and this change is apparent across a wide range of observations.  The global warming of the past 50 years is primarily due to human activities."^^xsd:string;   
+   gcis:isFindingOf <report/chapter/our-changing-climate>;
    gcis:confidence "high"^^xsd:string;
    gcis:descriptionOfEvidenceBase "The Key Message and Supporting Text Summaries..."^^xsd:string;
    rdf:rest "1";
