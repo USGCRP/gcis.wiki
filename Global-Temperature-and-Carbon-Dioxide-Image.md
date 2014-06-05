@@ -55,27 +55,26 @@ On July 31, 2013, [Kenneth Kunkel](http://data.globalchange.gov/person/1025), a 
    dcterms:created "2013-11-06T09:53:23"^^xsd:dateTime;                                    
    cito:cites "updated from Karl et al. 2009&lt;tbib&gt;e251f590-177e-4ba6-8ed1-6f68b5e54c8a&lt;/tbib&gt;".           
     
-:report/nca3/chapter/our-changing-climate/  ## the chapter in the NCA3 report in which the image is located
+<report/nca3/chapter/our-changing-climate>  ## the chapter in the NCA3 report in which the image is located
    a prov:Entity, gcis:Chapter, bibo:Chapter, gcis:Publication;
    dcterms:identifier "our-changing-climate";
    gcis:chapterNumber "2"^^xsd:integer;
    dcterms:title "Our Changing Climate"^^xsd:string;
-   gcis:ischapterOf :report/nca3/;
+   gcis:ischapterOf <report/nca3/>;
    gcis:hasURL "http://nca2014.globalchange.gov/report/our-changing-climate/introduction";
-   prov:wasAttributedTo :person/1009;
-                        :person/1008; 
-            prov:qualifiedAttribution [
-              a prov:Attribution;
-              prov:agent :person/1009;
-              prov:hadRole "Convening Lead Author"^^xsd:string;
+   prov:wasAttributedTo <person/1009>;
+   prov:wasAttributedTo <person/1008>;
+              prov:qualifiedAttribution [
+                 a prov:Attribution;
+                 prov:agent <person/1009>;
+                 prov:hadRole "Convening Lead Author"^^xsd:string;
               ];
-
-            prov:qualifiedAttribution [
-              a prov:Attribution;
-              prov:agent :person/1008;
-              prov:hadRole "Convening Lead Author"^^xsd:string;
+              prov:qualifiedAttribution [
+                 a prov:Attribution;
+                 prov:agent <person/1008>;
+                 prov:hadRole "Convening Lead Author"^^xsd:string;
               ];
-   gcis:hasFinding ":finding/global-climate-is-changing"^^xsd:string.
+   gcis:hasFinding "<finding/global-climate-is-changing>"^^xsd:string.
 
 :report/nca3    ## The NCA3 report described in first large batch of turtle above
    a prov:Entity, gcis:Report, bibo:Report, gcis:Publication;
