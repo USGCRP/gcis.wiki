@@ -43,18 +43,18 @@ On July 31, 2013, [Kenneth Kunkel](http://data.globalchange.gov/person/1025), a 
 
 
 
-:report/nca3/chapter/our-changing-climate/figure/global-temperature-and-carbon-dioxide ##The aforementioned
+<report/nca3/chapter/our-changing-climate/figure/global-temperature-and-carbon-dioxide> ##The aforementioned
                                                                                  ## figure housing the image
    a prov:Entity, gcis:figure;
    dcterms:identifier "global-temperature-and-carbon-dioxide";
    dcterms:title "Global Temperature and Carbon Dioxide"^^xsd:string;
-   gcis:isFigureOf :report/nca3/chapter/our-changing-climate;
-   gcis:isFigureOf :report/nca3;
-   gcis:hasImage :image/26fc56f4-b4e0-425b-adc8-14c6d961d558;
+   gcis:isFigureOf <report/nca3/chapter/our-changing-climate>;
+   gcis:isFigureOf <report/nca3>;
+   gcis:hasImage <image/26fc56f4-b4e0-425b-adc8-14c6d961d558>;
    rdf:value "2.2"^^xsd:float;
    gcis:hasCaption "Global annual average temperature (as measured over both land and oceans) has increased by more than 1.5°F (0.8°C) since 1880 (through 2012). Red bars show temperatures above the long-term average, and blue bars indicate temperatures below the long-term average. The black line shows atmospheric carbon dioxide (CO&lt;sub&gt;2&lt;/sub&gt;) concentration in parts per million (ppm). While there is a clear long-term global warming trend, some years do not show a temperature increase relative to the previous year, and some years show greater changes than others. These year-to-year fluctuations in temperature are due to natural processes, such as the effects of El Niños, La Niñas, and volcanic eruptions. (Figure source: updated from Karl et al. 2009&lt;tbib&gt;e251f590-177e-4ba6-8ed1-6f68b5e54c8a&lt;/tbib&gt;)."^^xsd:string;                  
    dcterms:created "2013-11-06T09:53:23"^^xsd:dateTime;                                    
-   cito:cites "updated from Karl et al. 2009&lt;tbib&gt;e251f590-177e-4ba6-8ed1-6f68b5e54c8a&lt;/tbib&gt;".           
+   cito:cites "updated from Karl et al. 2009&lt;tbib&gt;e251f590-177e-4ba6-8ed1-6f68b5e54c8a&lt;/tbib&gt;".                   
     
 <report/nca3/chapter/our-changing-climate>  ## the chapter in the NCA3 report in which the image is located
    a prov:Entity, gcis:Chapter, bibo:Chapter, gcis:Publication;
