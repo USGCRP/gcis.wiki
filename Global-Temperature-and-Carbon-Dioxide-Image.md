@@ -34,7 +34,7 @@ On July 31, 2013, [Kenneth Kunkel](http://data.globalchange.gov/person/1025), a 
    prov:wasDerivedFrom :dataset/nca3-ncdc-gst-anomalies-r201307;  ## image derived from a dataset
    prov:wasDerivedFrom :dataset/nca3-epi-co2-r201307;             ## image derived from a second dataset
    gcis:northBoundLatitude "90.00"^^xsd:float;    ## max and min. coordinates for area represented by image
-   gcis:southBoundLatitude "-90.00^^"xsd:float;
+   gcis:southBoundLatitude "-90.00"^^xsd:float;
    gcis:westBoundLongitude "180.00"^^xsd:float;
    gcis:eastBoundLongitude "-180.00"^^xsd:float;
    gcis:startedAt "1880-01-01T00:00:00"^^xsd:dateTime; ## temporal domain for contents in image
