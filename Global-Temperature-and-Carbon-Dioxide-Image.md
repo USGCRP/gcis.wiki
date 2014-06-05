@@ -77,7 +77,7 @@ On July 31, 2013, [Kenneth Kunkel](http://data.globalchange.gov/person/1025), a 
               ];
    gcis:hasFinding "<finding/global-climate-is-changing>"^^xsd:string.
 
-:report/nca3    ## The NCA3 report described in first large batch of turtle above
+<report/nca3>    ## The NCA3 report described in first large batch of turtle above
    a prov:Entity, gcis:Report, bibo:Report, gcis:Publication;
    dcterms:identifier "nca3";    
    dcterms:title "Climate Change Impacts in the United States: The Third National Climate Assessment"^^xsd:string;
@@ -85,7 +85,7 @@ On July 31, 2013, [Kenneth Kunkel](http://data.globalchange.gov/person/1025), a 
    dwc:year "2014"^^xsd:gYear;
    gcis:hasURL "http://nca2014.globalchange.gov";
    dcterms:type "assessment";
-   gcis:hasChapter :report/nca3/chapter/our-changing-climate/ .
+   gcis:hasChapter <report/nca3/chapter/our-changing-climate> .
 
 :finding/global-climate-is-changing  ## the finding related to the chapter listed above
    a prov:Entity, gcis:Finding; 
