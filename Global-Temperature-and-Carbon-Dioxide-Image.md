@@ -152,7 +152,7 @@ On July 31, 2013, [Kenneth Kunkel](http://data.globalchange.gov/person/1025), a 
               ] .
 
 <person/1025>      ## person behind the activity.  
-   a prov:Person;, foaf:Person, gcis:Agent;
+   a prov:Person, foaf:Person, gcis:Agent;
    dcterms:identifier "1025";
    foaf:firstName "Kenneth";
    foaf:lastName "Kunkel";
@@ -210,6 +210,3 @@ On July 31, 2013, [Kenneth Kunkel](http://data.globalchange.gov/person/1025), a 
 <country/US>                                           ## the US.  
    a dwc:countryCode, prov:Entity, dbpedia:Country, places:country;
    faogeopolitical:nameList "the United States of America"^^xsd:string.
-
-
-   
