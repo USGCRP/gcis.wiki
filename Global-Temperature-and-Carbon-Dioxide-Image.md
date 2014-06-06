@@ -118,79 +118,81 @@ On July 31, 2013, [Kenneth Kunkel](http://data.globalchange.gov/person/1025), a 
    gcis:hasSpatialExtent "maximum_latitude: 90.00; minimum_latitude: -90.00; maximum_longitude: 180.00; minimum_longitude: -180.00;";
    gcis:hasTemporalExtents "1000-01-01T00:00:00 2012-12-31T23:59:59".
    
-:activity/26fc56f4-nca3-ncdc-gst-anomalies-r201307-process a gcis:Activity;  ## Activity 1, the activity by 
-                                                             ## which the image was created using dataset 1
+<activity/26fc56f4-nca3-ncdc-gst-anomalies-r201307-process>   ## Activity 1, the activity by 
+                                                                                                ## which the image was created using dataset 1
+  a gcis: activity;                                                            
    dcterms:identifier "26fc56f4-nca3-ncdc-gst-anomalies-r201307-process";    
    dcterms:SizeOrDuration "6 hours"^^xsd:string;   
    fabio:ComputerFile "Atmos_CO2_conc_1000-2012.xlsx\r\n1880-2012.csv\r\nCS_global temp and co2_1880-2012_original.xlsx\r\nCS_global temp and co2 1880-2012 V3.png"; ## names of output datafiles
    dcmitype:InteractiveResource "MAC OS X (darwin x86_64 m64)"^^xsd:string;
    gcis:software: "Microsoft Excel for Mac 2011 Version 14.3.9"^^xsd:string;
    meth:Methodology "No additional methods were applied.";
-   prov:wasAttributedTo: :person/1025;
+   prov:wasAttributedTo: <person/1025>;
    prov:used :dataset/nca3-epi-co2-r201307
             prov:qualifiedAttribution [
               a prov:attribution;
-              prov:agent :person/1025;
+              prov:agent <person/1025>;
               prov:hadRole "scientist";
               ] .
    
-:activity/26fc56f4-nca3-ncdc-gst-anomalies-r201307-process a gcis:Activity;    ## Activity 2, the activity
+<activity/26fc56f4-nca3-ncdc-gst-anomalies-r201307-process>     ## Activity 2, the activity
                                                           ## by which the image was created using dataset 2
+   a gcis:activity
    dcterms:identifier "26fc56f4-nca3-epi-co2-r201307-process";
    dcterms:SizeOrDuration "6 hours"^^xsd:string;   
    fabio:DataFile "Atmos_CO2_conc_1000-2012.xlsx\r\n1880-2012.csv\r\nCS_global temp and co2_1880-2012_original.xlsx\r\nCS_global temp and co2 1880-2012 V3.png"; ## names of output datafiles
    dcmitype:InteractiveResource "MAC OS X (darwin x86_64 m64)"^^xsd:string;
    gcis:software: "Microsoft Excel for Mac 2011 Version 14.3.9"^^xsd:string;
    meth:Methodology "No additional methods were applied." ;
-   prov:wasAttributedTo: ":person/1025";
-   prov:used :dataset/nca3-epi-co2-r201307
+   prov:wasAttributedTo:  "<person/1025>";
+   prov:used <dataset/nca3-epi-co2-r201307>;
             prov:qualifiedAttribution [
               a prov:attribution;
-              prov:agent :person/1025;
+              prov:agent <person1025;
               prov:hadRole "scientist";
               ] .
 
-:person/1025   ## person behind the activity.  Note: K. Kunkel has URI /person/1025, not /person/kunkel
+<person:1025>      ## person behind the activity.  
    a prov:Person;, foaf:Person, gcis:Agent;
    dcterms:identifier "1025";
    foaf:firstName "Kenneth";
    foaf:lastName "Kunkel";
    vivo:orcidId "0000-0001-6667-7047";
    gcis:hasURL "http://cicsnc.org/people/kenneth-kunkel/"^^xsd:anyURI;
-   gcis:worksAt :organization/cooperative-institute-climate-satellites-nc. 
+   gcis:worksAt <organization/cooperative-institute-climate-satellites-nc>. 
 
-:organization/cooperative-institute-climate-satellites-nc  ## K. Kunkel's orgs
+<organization/cooperative-institute-climate-satellites-nc>  ## K. Kunkel's orgs
    a gcis:Organization, org:Organization, prov:Organization, foaf:Organization, gcis:Agent;
    dcterms:identifier "cics-nc";
    skos:prefLabel "Cooperative Institute for Climate and Satellites - NC";
    gcis:hasURL "http://www.cicsnc.org/"^^xsd:anyURI;
    dwc:countryCode "US".
 
-:person/1009                       ## person/1009
+<person/1009>                       ## person/1009
    a prov:Person, foaf:Person, gcis:Agent;   
    dcterms:identifier "1009";
    foaf:firstName "John";
    foaf:lastName "Walsh";
    vivo:orcidId "0000-0003-2424-5208";
    gcis:hasURL "http://www.iarc.uaf.edu/people/jwalsh"^^xsd:anyURI;
-   gcis:worksAt :organization/university-illinois. 
+   gcis:worksAt <organization/university-illinois>. 
 
-:organization/university-illinois  ## person/1009 (John Walsh's) orgs
+<organization/university-illinois>  ## person/1009 (John Walsh's) orgs
    a gcis:Organization, org:Organization, prov:Organization, foaf:Organization, gcis:Agent;
    dcterms:identifier "university-illinois";
    skos:prefLabel "University of Illinois";
    gcis:hasURL "http://illinois.edu"^^xsd:anyURI;
    dwc:countryCode "US".
 
-:person/1008                       ## person/1008
+<person1008 >                      ## person/1008
    a prov:Person, foaf:Person, gcis:Agent;   
    dcterms:identifier "1008";
    foaf:firstName "Donald";
    foaf:lastName "Wuebbles";
    gcis:hasURL "http://www.atmos.illinois.edu/people/wuebbles.htm"^^xsd:anyURI;
-   gcis:worksAt :organization/university-illinois. 
+   gcis:worksAt <organization/university-illinois>. 
 
-:organization/cooperative-institute-climate-satellites-nc ## identical orgs for /person/1009 & /person/1008
+<organization/cooperative-institute-climate-satellites-nc ## identical orgs
    a gcis:Organization, org:Organization, prov:Organization, foaf:Organization, gcis:Agent;
    dcterms:identifier "university-illinois";
    skos:prefLabel "University of Illinois";
@@ -200,18 +202,15 @@ On July 31, 2013, [Kenneth Kunkel](http://data.globalchange.gov/person/1025), a 
 "Atmos_CO2_conc_1000-2012.xlsx\r\n1880-2012.csv\r\nCS_global temp and co2_1880-2012_original.xlsx\r\nCS_global temp and co2 1880-2012 V3.png"  ## output files
    a prov:Entity.  
 
-"Mac OSX (darwin x86_64 m64)" ## computing environment.  to be consistent with PROV-O standards, I will 
-                              ## replace literal with cool URIs once developed in the API
+"Mac OSX (darwin x86_64 m64)" ## computing environment;
    a dcmitype:InteractiveResource.
 
 "Microsoft Excel for Mac 2011 Version 14.3.9" ## software used in the two activities
-                                              ## to be consistent with PROV-O standards, I will 
-                                              ## replace literal with cool URIs once developed in the API
    a prov:Entity, gcis:software, dbpedia:software.
 
-"US"                                           ## the US.  To be consistent with PROV-O standards, I will 
-                                              ## replace literal with cool URIs once developed in the API
+"US"                                           ## the US.  
    a dwc:countryCode, prov:Entity, dbpedia:Country, places:country;
    faogeopolitical:nameList "the United States of America"^^xsd:string.
+
 
    
