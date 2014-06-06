@@ -144,7 +144,7 @@ On July 31, 2013, [Kenneth Kunkel](http://data.globalchange.gov/person/1025), a 
    dcmitype:InteractiveResource "MAC OS X (darwin x86_64 m64)"^^xsd:string;
    gcis:software: "Microsoft Excel for Mac 2011 Version 14.3.9"^^xsd:string;
    meth:Methodology "No additional methods were applied." ;
-   prov:wasAttributedTo:  "<person/1025>";
+   prov:wasAttributedTo: <person/1025>;
    prov:used <dataset/nca3-epi-co2-r201307>;
             prov:qualifiedAttribution [
               a prov:attribution;
