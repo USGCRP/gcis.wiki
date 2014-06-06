@@ -43,8 +43,6 @@ On July 31, 2013, [Kenneth Kunkel](http://data.globalchange.gov/person/1025), a 
    gcis:endedAt "2012-12-31T23:59:59"^^xsd:dateTime;
    dcterms:subject "temperature, carbon dioxide, global, observed"^^xsd:string.  ## attributes
 
-
-
 <report/nca3/chapter/our-changing-climate/figure/global-temperature-and-carbon-dioxide> ##The aforementioned
                                                                                  ## figure housing the image
    a prov:Entity, fabio:Figure, gcis:figure; 
