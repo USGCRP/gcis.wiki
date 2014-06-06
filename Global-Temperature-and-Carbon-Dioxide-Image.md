@@ -77,7 +77,7 @@ On July 31, 2013, [Kenneth Kunkel](http://data.globalchange.gov/person/1025), a 
                  prov:agent <person/1008>;
                  prov:hadRole "Convening Lead Author"^^xsd:string;
               ];
-   gcis:hasFinding "<finding/global-climate-is-changing>"^^xsd:string.
+   gcis:hasFinding <finding/global-climate-is-changing>^^xsd:string.
 
 <report/nca3>    ## The NCA3 report described in first large batch of turtle above
    a prov:Entity, gcis:Report, bibo:Report, gcis:Publication;
