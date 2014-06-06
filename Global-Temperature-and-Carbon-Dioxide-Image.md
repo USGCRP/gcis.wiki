@@ -153,7 +153,7 @@ The image was created from a [NOAA dataset](http://data.globalchange.gov/dataset
               prov:hadRole "scientist";
               ] .
 
-<person/1025>      ## person behind the activity.  
+<person/1025>      ## Description of the person, Ken Kunkel, behind the activity.
    a prov:Person, foaf:Person, gcis:Agent;
    dcterms:identifier "1025";
    foaf:firstName "Kenneth";
@@ -162,14 +162,14 @@ The image was created from a [NOAA dataset](http://data.globalchange.gov/dataset
    gcis:hasURL "http://cicsnc.org/people/kenneth-kunkel/"^^xsd:anyURI;
    gcis:worksAt <organization/cooperative-institute-climate-satellites-nc>. 
 
-<organization/cooperative-institute-climate-satellites-nc>  ## K. Kunkel's orgs
+<organization/cooperative-institute-climate-satellites-nc>  ## Ken. Kunkel's organization
    a gcis:Organization, org:Organization, prov:Organization, foaf:Organization, gcis:Agent;
    dcterms:identifier "cics-nc";
    skos:prefLabel "Cooperative Institute for Climate and Satellites - NC";
    gcis:hasURL "http://www.cicsnc.org/"^^xsd:anyURI;
    dwc:countryCode "US".
 
-<person/1009>                       ## person/1009
+<person/1009>                       ## Information about John Walsh, a co-author of NCA Chapter 2
    a prov:Person, foaf:Person, gcis:Agent;   
    dcterms:identifier "1009";
    foaf:firstName "John";
@@ -178,14 +178,14 @@ The image was created from a [NOAA dataset](http://data.globalchange.gov/dataset
    gcis:hasURL "http://www.iarc.uaf.edu/people/jwalsh"^^xsd:anyURI;
    gcis:worksAt <organization/university-illinois>. 
 
-<organization/university-illinois>  ## person/1009 (John Walsh's) orgs
+<organization/university-illinois>  ## person/1009 (John Walsh's) organizations
    a gcis:Organization, org:Organization, prov:Organization, foaf:Organization, gcis:Agent;
    dcterms:identifier "university-illinois";
    skos:prefLabel "University of Illinois";
    gcis:hasURL "http://illinois.edu"^^xsd:anyURI;
    dwc:countryCode "US".
 
-<person/1008>                      ## person/1008
+<person/1008>                      ## Information about Don Wuebbles, a co-author of NCA Chapter 2
    a prov:Person, foaf:Person, gcis:Agent;   
    dcterms:identifier "1008";
    foaf:firstName "Donald";
@@ -193,22 +193,25 @@ The image was created from a [NOAA dataset](http://data.globalchange.gov/dataset
    gcis:hasURL "http://www.atmos.illinois.edu/people/wuebbles.htm"^^xsd:anyURI;
    gcis:worksAt <organization/university-illinois>. 
 
-<organization/cooperative-institute-climate-satellites-nc> ## identical orgs
+<organization/cooperative-institute-climate-satellites-nc> ## Like J. Walsh, D. Wuebbles works at the Univ. of 
+                                                           ## Illinois
    a gcis:Organization, org:Organization, prov:Organization, foaf:Organization, gcis:Agent;
    dcterms:identifier "university-illinois";
    skos:prefLabel "University of Illinois";
    gcis:hasURL "http://illinois.edu"^^xsd:anyURI;
    dwc:countryCode "US".
 
-<output_files/Atmos_CO2_conc_1000-2012.xlsx\r\n1880-2012.csv\r\nCS_global temp and co2_1880-2012_original.xlsx\r\nCS_global temp and co2 1880-2012 V3.png>  ## output files
+<output_files/Atmos_CO2_conc_1000-2012.xlsx\r\n1880-2012.csv\r\nCS_global temp and co2_1880-2012_original.xlsx\r\nCS_global temp and co2 1880-2012 V3.png>  ## data files that were outputted from the
+                                                                ## activity
    a prov:Entity.  
 
-<computing_env/Mac_OSX (darwin_x86_64_m64)> ## computing environment;
+<computing_env/Mac_OSX (darwin_x86_64_m64)> ## computing environment in which the activity was performed
    a dcmitype:InteractiveResource.
 
 <software/Microsoft_Excel_for_Mac_2011_Version_14.3.9> ## software used in the two activities
    a prov:Entity, gcis:software, dbpedia:software.
 
-<country/US>                                           ## the US.  
+<country/US>                                           ## the US, where the University of Illinois is 
+                                                       ## situated.  
    a dwc:countryCode, prov:Entity, dbpedia:Country, places:country;
    faogeopolitical:nameList "the United States of America"^^xsd:string.
