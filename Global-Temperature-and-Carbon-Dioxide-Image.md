@@ -119,7 +119,7 @@ On July 31, 2013, [Kenneth Kunkel](http://data.globalchange.gov/person/1025), a 
    gcis:hasTemporalExtents "1000-01-01T00:00:00 2012-12-31T23:59:59".
    
 <activity/26fc56f4-nca3-ncdc-gst-anomalies-r201307-process>   ## Activity 1, the activity by 
-                                                                                                ## which the image was created using dataset 1
+                                                        ## which the image was created using dataset 1
   a gcis: activity;                                                            
    dcterms:identifier "26fc56f4-nca3-ncdc-gst-anomalies-r201307-process";    
    dcterms:SizeOrDuration "6 hours"^^xsd:string;   
@@ -152,7 +152,7 @@ On July 31, 2013, [Kenneth Kunkel](http://data.globalchange.gov/person/1025), a 
               prov:hadRole "scientist";
               ] .
 
-<person:1025>      ## person behind the activity.  
+<person/1025>      ## person behind the activity.  
    a prov:Person;, foaf:Person, gcis:Agent;
    dcterms:identifier "1025";
    foaf:firstName "Kenneth";
@@ -184,7 +184,7 @@ On July 31, 2013, [Kenneth Kunkel](http://data.globalchange.gov/person/1025), a 
    gcis:hasURL "http://illinois.edu"^^xsd:anyURI;
    dwc:countryCode "US".
 
-<person1008 >                      ## person/1008
+<person/1008>                      ## person/1008
    a prov:Person, foaf:Person, gcis:Agent;   
    dcterms:identifier "1008";
    foaf:firstName "Donald";
@@ -192,23 +192,23 @@ On July 31, 2013, [Kenneth Kunkel](http://data.globalchange.gov/person/1025), a 
    gcis:hasURL "http://www.atmos.illinois.edu/people/wuebbles.htm"^^xsd:anyURI;
    gcis:worksAt <organization/university-illinois>. 
 
-<organization/cooperative-institute-climate-satellites-nc ## identical orgs
+<organization/cooperative-institute-climate-satellites-nc> ## identical orgs
    a gcis:Organization, org:Organization, prov:Organization, foaf:Organization, gcis:Agent;
    dcterms:identifier "university-illinois";
    skos:prefLabel "University of Illinois";
    gcis:hasURL "http://illinois.edu"^^xsd:anyURI;
    dwc:countryCode "US".
 
-"Atmos_CO2_conc_1000-2012.xlsx\r\n1880-2012.csv\r\nCS_global temp and co2_1880-2012_original.xlsx\r\nCS_global temp and co2 1880-2012 V3.png"  ## output files
+<output_files/Atmos_CO2_conc_1000-2012.xlsx\r\n1880-2012.csv\r\nCS_global temp and co2_1880-2012_original.xlsx\r\nCS_global temp and co2 1880-2012 V3.png>  ## output files
    a prov:Entity.  
 
-"Mac OSX (darwin x86_64 m64)" ## computing environment;
+<computing_env/Mac_OSX (darwin_x86_64_m64)> ## computing environment;
    a dcmitype:InteractiveResource.
 
-"Microsoft Excel for Mac 2011 Version 14.3.9" ## software used in the two activities
+<software/Microsoft_Excel_for_Mac_2011_Version_14.3.9> ## software used in the two activities
    a prov:Entity, gcis:software, dbpedia:software.
 
-"US"                                           ## the US.  
+<country/US>                                           ## the US.  
    a dwc:countryCode, prov:Entity, dbpedia:Country, places:country;
    faogeopolitical:nameList "the United States of America"^^xsd:string.
 
