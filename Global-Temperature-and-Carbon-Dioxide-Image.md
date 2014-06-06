@@ -139,7 +139,7 @@ On July 31, 2013, [Kenneth Kunkel](http://data.globalchange.gov/person/1025), a 
    a gcis:activity
    dcterms:identifier "26fc56f4-nca3-epi-co2-r201307-process";
    dcterms:SizeOrDuration "6 hours"^^xsd:string;   
-   fabio:DataFile "Atmos_CO2_conc_1000-2012.xlsx\r\n1880-2012.csv\r\nCS_global temp and co2_1880-2012_original.xlsx\r\nCS_global temp and co2 1880-2012 V3.png"; ## names of output datafiles
+   fabio:ComputerFile"Atmos_CO2_conc_1000-2012.xlsx\r\n1880-2012.csv\r\nCS_global temp and co2_1880-2012_original.xlsx\r\nCS_global temp and co2 1880-2012 V3.png"; ## names of output datafiles
    dcmitype:InteractiveResource "MAC OS X (darwin x86_64 m64)"^^xsd:string;
    gcis:software: "Microsoft Excel for Mac 2011 Version 14.3.9"^^xsd:string;
    meth:Methodology "No additional methods were applied." ;
