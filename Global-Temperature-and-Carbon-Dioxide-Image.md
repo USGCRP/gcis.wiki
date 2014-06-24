@@ -126,7 +126,7 @@ The image was created from a [NOAA dataset](http://data.globalchange.gov/dataset
    dcterms:SizeOrDuration "6 hours"^^xsd:string;   
    fabio:ComputerFile <Atmos_CO2_conc_1000-2012.xlsx\r\n1880-2012.csv\r\nCS_global temp and co2_1880-2012_original.xlsx\r\nCS_global temp and co2 1880-2012 V3.png>; ## names of output datafiles
    dcmitype:InteractiveResource <MAC_OS_X_(darwin_x86_64_m64)>"^^xsd:string;
-   gcis:software <Microsoft_Excel_for_Mac_2011_Version_14.3.9>^^xsd:string;
+   gcis:software <Microsoft_Excel_for_Mac_2011_Version_14.3.9>;
    meth:Methodology "No additional methods were applied.";
    prov:wasAttributedTo: <person/1025>;
    prov:used :dataset/nca3-epi-co2-r201307
@@ -141,9 +141,9 @@ The image was created from a [NOAA dataset](http://data.globalchange.gov/dataset
    a gcis:activity;
    dcterms:identifier "26fc56f4-nca3-epi-co2-r201307-process";
    dcterms:SizeOrDuration "6 hours"^^xsd:string;   
-   fabio:ComputerFile"Atmos_CO2_conc_1000-2012.xlsx\r\n1880-2012.csv\r\nCS_global temp and co2_1880-2012_original.xlsx\r\nCS_global temp and co2 1880-2012 V3.png"; ## names of output datafiles
+   fabio:ComputerFile "Atmos_CO2_conc_1000-2012.xlsx\r\n1880-2012.csv\r\nCS_global temp and co2_1880-2012_original.xlsx\r\nCS_global temp and co2 1880-2012 V3.png"; ## names of output datafiles
    dcmitype:InteractiveResource "MAC OS X (darwin x86_64 m64)"^^xsd:string;
-   gcis:software <Microsoft_Excel_for_Mac_2011_Version_14.3.9>^^xsd:string;
+   gcis:software <Microsoft_Excel_for_Mac_2011_Version_14.3.9>;
    meth:Methodology "No additional methods were applied." ;
    prov:wasAttributedTo: <person/1025>;
    prov:used <dataset/nca3-epi-co2-r201307>;
