@@ -1,3 +1,3 @@
 * [[Turtle]]
 * [[Ideas]]
-* [[Data Sources]]
+* [Data sources](https://github.com/USGCRP/gcis-sync/wiki)
