@@ -73,7 +73,7 @@ The table below maps observing systems from the [EOA1](http://www.whitehouse.gov
 "Global Seismographic Network (GSN)"|
 "Gravity Field and Steady-State Ocean Circulation Explorer (GOCE)"|
 "Gravity for the Redefinition of the American Vertical Datum (GRAV-D)"|
-"Gravity Recovery and Climate Experiment (GRACE) satellite"|
+"Gravity Recovery and Climate Experiment (GRACE) satellite"| [/platform/gravity-recovery-and-climate-experiment](http://data.globalchange.gov/platform/gravity-recovery-and-climate-experiment)
 "High Frequency (HF) Coastal Radars"|
 "International Doppler Radar"|
 "International Global Navigation Satellite Systems (GNSS)"|
@@ -120,7 +120,7 @@ The table below maps observing systems from the [EOA1](http://www.whitehouse.gov
 "Smithsonian Institution Global Earth Observatory (SIGEO)"|
 "SNOwpack TELemetry (SNOTEL)"|
 "Soil Climate Analysis Network (SCAN)"|
-"Soil Moisture and Ocean Salinity Mission (SMOS) satellite (ESA)"|
+"Soil Moisture and Ocean Salinity Mission (SMOS) satellite (ESA)"| [/platform/soil-moisture-and-ocean-salinity-earth-explorer-opportunity-mission](http://data.globalchange.gov/platform/soil-moisture-and-ocean-salinity-earth-explorer-opportunity-mission)
 "Solar and Heliospheric Observatory (SOHO) satellite"|
 "Solar Dynamics Observatory (SDO) satellite"|
 "Solar Electro-Optical Network (SEON) "|
