@@ -64,7 +64,7 @@ The table below maps observing systems from the [EOA1](http://www.whitehouse.gov
 "Fisheries Observers on Commercial Vessels"|
 "Global Avian Influenza Surveillance"|
 "Global Biodiversity Information Facility Network (GBIF)"|
-"Global Change Observation Mission - Water (GCOM-W) Advanced Microwave Scanning Radiometer 2 (AMSR2) "|
+"Global Change Observation Mission - Water (GCOM-W) Advanced Microwave Scanning Radiometer 2 (AMSR2) "| [/platform/global-change-observation-mission-w1/instrument/advanced-microwave-scanning-radiometer-2](http://data.globalchange.gov/platform/global-change-observation-mission-w1/instrument/advanced-microwave-scanning-radiometer-2)
 "Global Climate Observing System (GCOS) Upper Air Network (GUAN) "|
 "Global Lake Ecological Observatory Network (GLEON)"|
 "Global Navigation Satellite System Meteorology (GNSS-Met)"|
