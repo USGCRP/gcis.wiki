@@ -55,7 +55,7 @@ The table below maps observing systems from the [EOA1](http://www.whitehouse.gov
 "Disaster Monitoring Constellation (DMC) satellites (foreign)"|
 "DOE Atmospheric Radiation Measurement (ARM) Climate Research Facility"|
 "Drifting Buoy Network"|
-"Earth Observing Satellite - 1 (EO-1)"|
+"Earth Observing Satellite - 1 (EO-1)"| [/platform/new-millenium-program-earth-observing-1](http://data.globalchange.gov/platform/new-millenium-program-earth-observing-1)
 "EPA Emissions Source Testing/ Measurement Programs (EST/M)"|
 "EPA Water Quality Samples"|
 "Farm Operator Surveys"|
