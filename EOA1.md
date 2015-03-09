@@ -34,7 +34,7 @@ The table below maps observing systems from the [EOA1](http://www.whitehouse.gov
 "Aqua satellite"|
 "Argo Oceanographic Profilers"|
 "Atmospheric Integrated Research Monitoring Network (AIRMoN)"|
-"Aura satellite"|
+"Aura satellite"| [/platform/aura](http://data.globalchange.gov/platform/aura)
 "Automated Surface Observing System (ASOS)"|
 "Automated Weather Observing System (AWOS)"|
 "Autonomous Underwater Vehicles (AUVs) - temperature, salinity, and currents measurements"|
