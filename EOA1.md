@@ -12,12 +12,12 @@ The table below maps observing systems from the [EOA1](http://www.whitehouse.gov
 "Forest Inventory and Analysis (FIA)"|
 "Aircraft Meteorological Observations (e.g., MDCRS, AMDAR)"|
 "National Water Level Observation Network (NWLON) "|
-"Terra satellite"|
+"Terra satellite"| [/platform/terra](http://data.globalchange.gov/platform/terra)
 "MetOp - Polar Orbiting Operational Meteorology (satellite, EUMETSAT)"|
 "Radiosonde Observations by National Weather Service (RAOBS)"|
 "USGS Stream Gage Network"|
-"Suomi National Polar-orbiting Partnership (S-NPP) satellite"|
-" Jason satellite"|
+"Suomi National Polar-orbiting Partnership (S-NPP) satellite"| [/platform/suomi-national-polar-orbiting-partnership](https://data.globalchange.gov/platform/suomi-national-polar-orbiting-partnership)
+" Jason satellite"| [/platform/jason-1](https://data.globalchange.gov/platform/jason-1)
 "Advanced Composition Explorer (ACE) satellite"|
 "Advanced National Seismic System (ANSS)"|
 "Aerial Observers - Aerial Detection Surveys (ADS)"|
@@ -31,7 +31,7 @@ The table below maps observing systems from the [EOA1](http://www.whitehouse.gov
 "Airport Surveillance Radar (ASR)"|
 "American Academy of Allergy Asthma & Immunology National Allergy Bureau (AAAAI-NAB) pollen counts"|
 "AmeriFlux Network"|
-"Aqua satellite"|
+"Aqua satellite"| [/platform/aqua](http://data.globalchange.gov/platform/aqua)
 "Argo Oceanographic Profilers"|
 "Atmospheric Integrated Research Monitoring Network (AIRMoN)"|
 "Aura satellite"| [/platform/aura](http://data.globalchange.gov/platform/aura)
