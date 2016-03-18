@@ -11,3 +11,8 @@ Additionally, run the above `source` command in your current shell (or log out a
 If installing from an AWS ubuntu image, also needed are:
 
     git git-man
+
+Might want to consider these, too:
+
+    Suggested packages:
+    git-daemon-run git-daemon-sysvinit git-doc git-el git-email git-gui gitk gitweb git-arch git-bzr git-cvs git-mediawiki git-svn
