@@ -16,3 +16,7 @@ Might want to consider these, too:
 
     Suggested packages:
     git-daemon-run git-daemon-sysvinit git-doc git-el git-email git-gui gitk gitweb git-arch git-bzr git-cvs git-mediawiki git-svn
+
+## cd gcis
+
+Need to `git clone` the project first, naturally.
