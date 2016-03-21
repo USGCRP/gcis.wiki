@@ -17,13 +17,15 @@ Might want to consider these, too:
     Suggested packages:
     git-daemon-run git-daemon-sysvinit git-doc git-el git-email git-gui gitk gitweb git-arch git-bzr git-cvs git-mediawiki git-svn
 
-## cd gcis
+## Install of Perl prerequisites
+
+### cd gcis
 
 Need to `git clone` the project first, naturally.
 
-## cpanm --installdeps
+### cpanm --installdeps
 
-###_You need to use `--force` or installing the below packages fails!_
+####_You need to use `--force` or installing the below packages fails!_
 
 * **DateTime::Format::Human::Duration failed**
 
