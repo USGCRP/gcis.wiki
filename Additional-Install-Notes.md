@@ -20,3 +20,41 @@ Might want to consider these, too:
 ## cd gcis
 
 Need to `git clone` the project first, naturally.
+
+## cpanm --installdeps
+
+###_You need to use `--force` or installing the below packages fails!_
+
+* **DateTime::Format::Human::Duration failed**
+
+    This is apparently a known bug.  See bug #[108601](https://rt.cpan.org/Public/Bug/Display.html?id=108601)
+
+    It exhibits as:  
+
+
+        Failed test 'locale key as $DateTime obj format_duration()'
+        Failed test 'locale key as $DateTime->{'locale'} format_duration()'
+        Failed test 'Object's locale used in format_duration_between()'
+        Failed test at t/02.array.t line 19.
+
+
+* **Rose::DB::Object failed**
+
+    This issue has been reported by Robert as [parse_interval test failing on postgres](https://github.com/siracusa/rose/issues/9)
+
+    It exhibits as: 
+
+
+        Failed test 'parse_interval (-0:1:)'
+        Failed test 'parse_interval alt check 4'
+        Failed test 'parse_interval (2:)'
+        Failed test 'parse_interval alt check 6'
+        Failed test 'parse_interval (-1 y 3 h -57 M 4 s)'
+        Failed test 'parse_interval alt check 12'
+        Failed test 'parse_interval (5 h -208 m -495 s)'
+        Failed test 'parse_interval (-208 m -495 s)'
+        Failed test 'parse_interval (5 h 208 m 495 s)'
+        Failed test 'parse_interval (:)'
+
+
+    
