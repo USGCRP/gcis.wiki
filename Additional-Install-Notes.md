@@ -80,3 +80,8 @@ You need to force PostgreSQL to **reload the config file** by sending a SIGHUP s
     gcis=# alter database gcis set search_path to gcis_metadata, pg_catalog;
     gcis=# \q
 
+## Configuration
+
+If you want logs (and you do) you need to create the dir:
+
+    mkdir ~/gcis/log
