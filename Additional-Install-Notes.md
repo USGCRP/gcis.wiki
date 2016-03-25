@@ -58,5 +58,12 @@ Need to `git clone` the project first, naturally.
         Failed test 'parse_interval (5 h 208 m 495 s)'
         Failed test 'parse_interval (:)'
 
+## Database configuration
 
-    
+**Not** needed under postgres 9.3 (at least not 9.3.11):
+
+    #custom_variable_classes = 'audit'   # list of custom variable class names
+
+You need to force PostgreSQL to **reload the config file** by sending a SIGHUP signal.  You can restart postgres, or use kill:
+
+    sudo kill -HUP <PID of postgres>
