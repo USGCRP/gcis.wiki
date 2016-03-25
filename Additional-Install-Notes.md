@@ -67,3 +67,16 @@ Need to `git clone` the project first, naturally.
 You need to force PostgreSQL to **reload the config file** by sending a SIGHUP signal.  You can restart postgres, or use kill:
 
     sudo kill -HUP <PID of postgres>
+
+## Database installation
+
+`./Build dbinstall` only provides a skeletal database.  To get a fully populated database, you need to download a full dump, and import that as the gcis database.  Below the file name of the dump is assumed to be `gcis-full-dump.sql`
+
+    ~/gcis$ psql postgres
+    postgres=# drop database gcis;
+    postgres=# create database gcis with owner = postgres tablespace = pg_default connection limit = -1;
+    postgres=# \c gcis
+    gcis=# \i gcis-full-dump.sql
+    gcis=# alter database gcis set search_path to gcis_metadata, pg_catalog;
+    gcis=# \q
+
