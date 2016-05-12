@@ -1,5 +1,3 @@
-# Seven Steps to Adding New GCIS Capabilities
-
 There are Seven Steps to adding new GCIS capabilities:
 
 1. Database tables
