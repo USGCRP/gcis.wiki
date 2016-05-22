@@ -280,8 +280,7 @@ Example: University of X at Y changes its name to University of X.  However, it 
 **_Since we tie people and organizations with publications,_** we use what is mentioned in the publication even if the affiliation has since changed.  For example, we keep "National Climatic Data Center" even though it is now the "National Centers for Environmental Information."  Since it was NCDC at the time of the publication, we keep it as such and employ the methodology used above.  As such, if a webpage URL is the same as that in a previous publication but now includes the "National Centers for Environmental Information" banner, we use NCDC in-lieu of NCEI if that is what the author would have seen at the time it was cited.   
 One last thing - if am organization relationship changes, do not revise.  Simply update with the new relationship, keeping the older one.
 
-## Examples of orgs that may be called differently in the literature than in how they appear in GCIS:
-Orgs can be named differently in the literature.  Examples in GCIS:
+## Examples of orgs that may be called differently in the literature than in how they appear in GCIS.  The following is a non-exhaustive list.
 * University of Stockholm is in GCIS as Stockholm University.
 * UPMC 6 is in GCIS as Universite de Pierre et Marie Curie
 * Cornell University Experiment Station at Geneva, or Geneva Experiment Station is in GCIS as New York State Agricultural Experiment Station
