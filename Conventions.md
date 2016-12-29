@@ -216,7 +216,7 @@ _**Since we tie people and organizations with publications, we use what is menti
    * "foundation" - self-explanatory
    * "independent_scholar" = If someone authors a paper on his or her own (i.e., not on behalf of any company), then the org type is "independent_scholar."  E.g. "John Smith," retired from NOAA, would be entered into GCIS as name: John Smith; organization: John Smith, with an organization type independent_scholar
    * "intergovernmental" - self-explanatory
-   * "International" - self-explanatory but not one that is intergovernmental
+   * "International" - self-explanatory but not one that is intergovernmental. Please refer [#459](https://github.com/USGCRP/gcis/issues/459) to categorize international organizations.
    * "municipal" - we don't use this much, but we could conceivably replace "city" with municipal" with a simple database patch
    * "national" - for the equivalent of Federal organizations but for which are outside the US.  Example: "UK Environment Agency" is the British equivalent of our EPA.
    * "ngo" - An official non-governmental organization, such as Greenpeace
