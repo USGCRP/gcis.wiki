@@ -30,4 +30,7 @@
   # \i YYYY-MM-DD_GCIS_vX.Y.Z_database_contents.dump
   ```
  
-* Obsolete as of the completion of [#488](https://github.com/USGCRP/gcis/issues/488)
+
+***
+
+\* Obsolete as of the completion of [#488](https://github.com/USGCRP/gcis/issues/488)
