@@ -14,10 +14,9 @@
   x YYYY-MM-DD_GCIS_vX.Y.Z_database_schema.dump
   ```
 
-2. create the user 'gcisops' (& 'bduggan'*)
+2. create the user 'gcisops'*
 
   `$ createuser -s -r -d gcisops`  
-  `$ createuser -s -r -d bduggan`
 
  
 3. create the database 'gcis', load the schema, set your audit variables, load the content
@@ -33,4 +32,4 @@
 
 ***
 
-\* Obsolete as of the completion of [#488](https://github.com/USGCRP/gcis/issues/488)
+\* If you would like to use a different user than 'gcisops', use that name instead & replace all instances of 'gcisops' with your preferred username in the two SQL dumps.
