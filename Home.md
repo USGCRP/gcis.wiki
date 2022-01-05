@@ -1,4 +1,5 @@
 * [[Adding New GCIS Capabilities in Seven Steps]]
+* ERD Diagram
 * [[Conventions]]
    * [ORCiD](https://github.com/USGCRP/gcis/wiki/Conventions#orcid)
    * [Identifier conventions (ORCiDs and DOIs)](https://github.com/USGCRP/gcis/wiki/Conventions#identifier-conventions-orcids-and-dois)
